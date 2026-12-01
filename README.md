@@ -9,14 +9,12 @@ Updated **daily** — postings are pulled automatically from company job boards,
 **Legend:** 🆕 added in the last 7 days · ⏰ deadline (🔥 = within 7 days) · 🛂 visa info · 🗣 extra language required · 🧪 assessment type — badges appear only when the info is known. Season `—` = not stated in the posting.
 
 <!-- TABLE:START -->
-**128 open** · 159 total · last updated 2026-11-30
+**121 open** · 164 total · last updated 2026-12-01
 
-### 🇭🇰 Hong Kong (50)
+### 🇭🇰 Hong Kong (48)
 
 | Company | Role | Track | Location | Season | Link |
 |---|---|---|---|---|---|
-| **Barclays** | Electronic Trading Associate Summer Internship Programme 2027 Hong Kong | Quant | Hong Kong, Cheung Kong Center | 2027 | [Apply](https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Hong-Kong-Cheung-Kong-Center/Electronic-Trading-Associate-Summer-Internship-Programme-2027-Hong-Kong_JR-0000117566) |
-| **Barclays** | Quantitative Analytics Associate Off Cycle Internship 2027 Hong Kong | Quant | Hong Kong, Cheung Kong Center | Off Cycle 2027 | [Apply](https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Hong-Kong-Cheung-Kong-Center/Quantitative-Analytics-Associate-Off-Cycle-Internship-2027-Hong-Kong_JR-0000117565) |
 | **Bybit** | [Intern] Big Data Development Engineer Intern | Data | Hong Kong SAR | — | [Apply](https://job-boards.eu.greenhouse.io/bybit/jobs/4971692101) |
 | **Bybit** | Mobile Development Engineer Intern | SWE | Hong Kong SAR, Kuala Lumpur, Malaysia | — | [Apply](https://job-boards.eu.greenhouse.io/bybit/jobs/5016935101) |
 | **Bybit** | [Intern] Test Development Engineer Intern | SWE | Hong Kong SAR, Kuala Lumpur, Malaysia | — | [Apply](https://job-boards.eu.greenhouse.io/bybit/jobs/4971569101) |
@@ -66,15 +64,12 @@ Updated **daily** — postings are pulled automatically from company job boards,
 | **Tower Research Capital** | Quantitative Researcher Intern, PhD or Postdoc | Quant | Singapore, Hong Kong, Shanghai, Sydney | — | [Apply](https://www.tower-research.com/open-positions/?gh_jid=8168634) |
 | **Tower Research Capital** | Software Engineer, C++ - Graduate Opportunity | SWE | Hong Kong, Singapore | New Grad | [Apply](https://www.tower-research.com/open-positions/?gh_jid=8245433) |
 
-### 🇸🇬 Singapore (65)
+### 🇸🇬 Singapore (62)
 
 | Company | Role | Track | Location | Season | Link |
 |---|---|---|---|---|---|
 | **Amazon** | Data Center Infrastructure Engineering Intern, Colocation Regional Engineering | Hardware | Singapore | — | [Apply](https://www.amazon.jobs/en/jobs/10507775/data-center-infrastructure-engineering-intern-colocation-regional-engineering) |
-| **Amazon** | Software Developer Intern, Field Innovation, Security Search and Observability (SSO) | SWE | Singapore | — | [Apply](https://www.amazon.jobs/en/jobs/10544261/software-developer-intern-field-innovation-security-search-and-observability-sso) |
 | **Amazon** | Control Engineer Intern, AWS Data Center Controls Deployment & Services team | Hardware | Singapore | — | [Apply](https://www.amazon.jobs/en/jobs/10579407/control-engineer-intern-aws-data-center-controls-deployment-services-team) |
-| **AppLovin** | Product Management Intern (2027 Summer Internship) | Product | Singapore | Summer 2027 | [Apply](https://boards.greenhouse.io/applovin/jobs/4713039006?gh_jid=4713039006) |
-| **Barclays** | Quantitative Analytics Associate Off Cycle Internship 2027 Singapore | Quant | Singapore, Marina Bay Financial Tower 2 | Off Cycle 2027 | [Apply](https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Singapore-Marina-Bay-Financial-Tower-2/Quantitative-Analytics-Associate-Off-Cycle-Internship-2027-Singapore_JR-0000117563) |
 | **Citi** | Technology- Application Development, Summer Analyst, Singapore 2027 | SWE | Singapore  Singapore | 2027 | [Apply](https://citi.wd5.myworkdayjobs.com/2/job/Singapore--Singapore/Technology--Application-Development--Summer-Analyst--Singapore-2027--_261005873) |
 | **Coinbase** | Software Engineer Intern | SWE | Hybrid - Singapore | — | [Apply](https://www.coinbase.com/careers/positions/8175873?gh_jid=8175873) |
 | **Deutsche Bank** | Technology intern - YTP | SWE | Singapore, One Raffles Quay | — | [Apply](https://db.wd3.myworkdayjobs.com/DBWebsite/job/Singapore-One-Raffles-Quay/Technology-intern---YTP_R0453251) |
@@ -83,13 +78,10 @@ Updated **daily** — postings are pulled automatically from company job boards,
 | **HP** | College Intern - Data Science | Data | Singapore, South West, Singapore | — | [Apply](https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Singapore-South-West-Singapore/College-Intern---Data-Science_UNI4644-2) |
 | **HP** | College Intern – Hardware Test Automation & AI Engineer | AI/ML | Singapore, South West, Singapore | — | [Apply](https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Singapore-South-West-Singapore/College-Intern---Hardware-Test-Automation---AI-Engineer_UNI4954-1) |
 | **HP** | College Intern - Electrical Hardware Engineering | Hardware | Singapore, South West, Singapore | — | [Apply](https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Singapore-South-West-Singapore/College-Intern---Electrical-Hardware-Engineering_UNI4952) |
-| **HP** | College Intern - Firmware Engineering | Hardware | Singapore, South West, Singapore | — | [Apply](https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Singapore-South-West-Singapore/College-Intern---Firmware-Engineering_UNI5128-1) |
 | **Jane Street** | Network Engineer (Summer Internship) | SWE | Singapore | — | [Apply](https://www.janestreet.com/join-jane-street/position/8693539002/) |
 | **Jane Street** | Software Engineer (New Grad) | SWE | Singapore | New Grad | [Apply](https://www.janestreet.com/join-jane-street/position/8646746002/) |
 | **Jane Street** | Software Engineer (Summer Internship) | SWE | Singapore | — | [Apply](https://www.janestreet.com/join-jane-street/position/8632392002/) |
 | **Jump Trading** | Campus AI/ML Researcher (Intern) | AI/ML | Hong Kong, Shanghai, Singapore | — | [Apply](https://www.jumptrading.com/hr/job?gh_jid=8027938) |
-| **Jump Trading** | Campus C++ Software Engineer (Intern) | SWE | Singapore | — | [Apply](https://www.jumptrading.com/hr/job?gh_jid=8027946) |
-| **Jump Trading** | Campus Python Software Engineer (Intern) | SWE | Singapore | — | [Apply](https://www.jumptrading.com/hr/job?gh_jid=8027955) |
 | **Jump Trading** | Campus Quantitative Researcher (Intern) | Quant | Singapore | — | [Apply](https://www.jumptrading.com/hr/job?gh_jid=8027939) |
 | **Jump Trading** | Campus Quantitative Trader (Intern) | Quant | Singapore | — | [Apply](https://www.jumptrading.com/hr/job?gh_jid=8027941) |
 | **Jump Trading** | Campus Systems Engineer (Intern) | SWE | Singapore | — | [Apply](https://www.jumptrading.com/hr/job?gh_jid=8027952) |
@@ -97,15 +89,18 @@ Updated **daily** — postings are pulled automatically from company job boards,
 | **KLA** 🆕 | Electrical AI Robotic Engineer (Internship) | AI/ML | Singapore, Singapore | — | [Apply](https://kla.wd1.myworkdayjobs.com/Search/job/Singapore-Singapore/Electrical-AI-Robotic-Engineer--Internship-_2643499) |
 | **Micron** | Intern – Engineering Program Management | SWE | Fab 10A, Singapore | — | [Apply](https://micron.wd1.myworkdayjobs.com/External/job/Fab-10A-Singapore/Intern---Engineering-Program-Management_JR116075) |
 | **Micron** | Intern - SSD Validation Engineer | SWE | MSB, Singapore | — | [Apply](https://micron.wd1.myworkdayjobs.com/External/job/MSB-Singapore/Intern---SSD-Validation-Engineer_JR114972) |
-| **Micron** | Intern, Facilities AI Engineering | AI/ML | Fab 10N/X, Singapore | — | [Apply](https://micron.wd1.myworkdayjobs.com/External/job/Fab-10NX-Singapore/Intern--Facilities-AI-Engineering_JR111170) |
 | **Micron** | Intern - Industrial Engineer | SWE | Fab 10A, Singapore | — | [Apply](https://micron.wd1.myworkdayjobs.com/External/job/Fab-10A-Singapore/Intern---Industrial-Engineer_JR111008) |
 | **Micron** | Intern- Solutions Engineer | SWE | Fab 10A, Singapore | — | [Apply](https://micron.wd1.myworkdayjobs.com/External/job/Fab-10A-Singapore/Intern--Solutions-Engineer_JR109820) |
 | **Micron** | Intern - MSH Process & Equipment Engineering | Hardware | Fab 10A, Singapore | — | [Apply](https://micron.wd1.myworkdayjobs.com/External/job/Fab-10A-Singapore/Intern---MSH-PEE_JR116666) |
 | **Micron** | Intern - Firmware and Product Test Engineer | Hardware | MSB, Singapore | — | [Apply](https://micron.wd1.myworkdayjobs.com/External/job/MSB-Singapore/Intern---Firmware-and-Product-Test-Engineer_JR117289) |
 | **Micron** 🆕 | Intern - MSB Process & Equipment Engineer | Hardware | MSB, Singapore | — | [Apply](https://micron.wd1.myworkdayjobs.com/External/job/MSB-Singapore/Intern---MSB-Process---Equipment-Engineer_JR110012) |
 | **Micron** 🆕 | Intern – Yield Analysis & AI | AI/ML | Fab 10N/X, Singapore | — | [Apply](https://micron.wd1.myworkdayjobs.com/External/job/Fab-10NX-Singapore/Intern---Yield-Analysis---AI_JR118367) |
-| **Micron** 🆕 | Intern - Data Scientist | Data | Fab 10A, Singapore | — | [Apply](https://micron.wd1.myworkdayjobs.com/External/job/Fab-10A-Singapore/Intern---Data-Scientist_JR118296) |
 | **Micron** 🆕 | Intern – Process Engineering Technician (CVD) | Hardware | Fab 10N/X, Singapore | — | [Apply](https://micron.wd1.myworkdayjobs.com/External/job/Fab-10NX-Singapore/Intern---Process-Engineering-Technician--CVD-_JR117867) |
+| **Micron** 🆕 | Intern - HIG-HBM Product System Engineering | SWE | Fab 10A, Singapore | — | [Apply](https://micron.wd1.myworkdayjobs.com/External/job/Fab-10A-Singapore/Intern---HIG-HBM-Product-System-Engineering_JR114602) |
+| **Micron** 🆕 | Intern - Advanced Packaging Technology Design and Data Analysis | Data | Fab 10A, Singapore | — | [Apply](https://micron.wd1.myworkdayjobs.com/External/job/Fab-10A-Singapore/Intern---Advanced-Packaging-Technology-Design-and-Data-Analysis_JR118749) |
+| **Micron** 🆕 | Intern - Advanced Packaging Technology Development Process Integration | SWE | Fab 10A, Singapore | — | [Apply](https://micron.wd1.myworkdayjobs.com/External/job/Fab-10A-Singapore/Intern---Advanced-Packaging-Technology-Development-Process-Integration_JR118745) |
+| **Micron** 🆕 | Intern - HIG HBM Product & System Engineering, Media Health Manufacturing | SWE | Fab 10A, Singapore | — | [Apply](https://micron.wd1.myworkdayjobs.com/External/job/Fab-10A-Singapore/Intern---HIG-HBM-Product---System-Engineering--Media-Health-Manufacturing_JR118471) |
+| **Micron** 🆕 | Intern - HBM Manufacturing Data Analytics & Automation Technician | Data | Fab 10A, Singapore | — | [Apply](https://micron.wd1.myworkdayjobs.com/External/job/Fab-10A-Singapore/Intern---HBM-Manufacturing-Data-Analytics---Automation-Technician_JR118541) |
 | **NVIDIA** | Research Intern, Robotics - 2027 | AI/ML | Singapore, Pasir Panjang | 2027 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Singapore-Pasir-Panjang/Research-Intern--Robotics---2027_JR2028499) |
 | **NVIDIA** | Research Intern, Robotics — NVIDIA Research | AI/ML | Singapore, Pasir Panjang | — | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Singapore-Pasir-Panjang/Research-Intern--Robotics---NVIDIA-Research_JR2028498) |
 | **Palantir** | Software Engineer, Internship | SWE | Singapore, Singapore | — | [Apply](https://jobs.lever.co/palantir/3531977a-9b2f-40a0-a486-4eeb38e75fc1) |
@@ -136,19 +131,17 @@ Updated **daily** — postings are pulled automatically from company job boards,
 | **Virtu Financial** | 2027 Internship - Quantitative Trading | Quant | Singapore | 2027 | [Apply](https://job-boards.greenhouse.io/virtu/jobs/5208637002) |
 | **Virtu Financial** | 2027 Internship – Software Engineer | SWE | Singapore | 2027 | [Apply](https://job-boards.greenhouse.io/virtu/jobs/5513756002) |
 
-### 🇰🇷 South Korea (20)
+### 🇰🇷 South Korea (18)
 
 | Company | Role | Track | Location | Season | Link |
 |---|---|---|---|---|---|
 | **NAVER** | [네이버웹툰] AI Engineer (체험형 인턴)<br>⏰ 2026-12-13 | AI/ML | Seongnam (Pangyo), Korea | — | [Apply](https://recruit.navercorp.com/rcrt/view.do?annoId=30005739) |
-| **Daangn (당근)** | Software Engineer, Android (인턴) | SWE | SEOUL | — | [Apply](https://about.daangn.com?gh_jid=7980543003) |
 | **FuriosaAI** | Algorithm - AI Research Engineer Intern | AI/ML | Seoul, South Korea | — | [Apply](https://furiosa.ai/careers?gh_jid=4005768201) |
 | **Kakao (카카오)** | 생성형 모델 Research Engineer (Post-training) (신입/경력) | AI/ML | 판교 | New Grad | [Apply](https://careers.kakao.com/jobs/P-14581) |
 | **Kakao (카카오)** | LLM Research Engineer (Post-training) (신입/경력) | AI/ML | 판교 | New Grad | [Apply](https://careers.kakao.com/jobs/P-14558) |
 | **Kakao (카카오)** | LLM Research Engineer (Pre-training) (신입/경력) | AI/ML | 판교 | New Grad | [Apply](https://careers.kakao.com/jobs/P-14559) |
 | **Kakao (카카오)** 🆕 | Foundation Model Research Engineer_인턴 | SWE | 판교 | — | [Apply](https://careers.kakao.com/jobs/P-14593) |
 | **Kakao (카카오)** 🆕 | Multimodal LLM Application Research Engineer_인턴 | AI/ML | 판교 | — | [Apply](https://careers.kakao.com/jobs/P-14595) |
-| **KRAFTON** | [AI Frontier Div.] Research Assistant (일본어 능통자, 인턴) | AI/ML | Seoul, Seoul, South Korea | — | [Apply](https://job-boards.greenhouse.io/krafton/jobs/8908312002) |
 | **KRAFTON** | [AI Research Div.] Foundation Model Evaluation Engineer - 독자 AI 파운데이션 모델 (2년 이상 / 인턴) | AI/ML | Seoul | — | [Apply](https://job-boards.greenhouse.io/krafton/jobs/8632414002) |
 | **KRAFTON** | [AI Research Div.] Research Scientist Intern - 독자 AI 파운데이션 모델 (2년 이상 / 인턴) | AI/ML | Seoul | — | [Apply](https://job-boards.greenhouse.io/krafton/jobs/8401231002) |
 | **KRAFTON** | [AI Research Div.] Research Scientist - Specialized Model (2년 이상 / 인턴) | AI/ML | Seoul, Seoul, South Korea | — | [Apply](https://job-boards.greenhouse.io/krafton/jobs/8836426002) |
@@ -161,7 +154,7 @@ Updated **daily** — postings are pulled automatically from company job boards,
 | **Palantir** | Forward Deployed Software Engineer, New Grad - Commercial | SWE | Seoul, South Korea | New Grad | [Apply](https://jobs.lever.co/palantir/341d5cae-a473-4813-9a6c-0f67fcc1b253) |
 | **Sendbird** | AI Agent Engineer, Intern | AI/ML | Seoul, South Korea | — | [Apply](https://sendbird.com/careers?gh_jid=8276676002) |
 
-<details><summary>🔒 Closed postings (31)</summary>
+<details><summary>🔒 Closed postings (43)</summary>
 
 | Company | Role | Track | Location | Season | Link |
 |---|---|---|---|---|---|
@@ -171,16 +164,26 @@ Updated **daily** — postings are pulled automatically from company job boards,
 | **AIA** | Security Awareness Intern | SWE | Singapore, SG-AIA Singapore | — | 🔒 Closed |
 | **Airwallex** | Software Engineer Intern (Jan to Jun 2027) | SWE | SG - Singapore | Jan to Jun 2027 | 🔒 Closed |
 | **Airwallex** | Software Engineer Intern (Summer 2027) | SWE | SG - Singapore | Summer 2027 | 🔒 Closed |
+| **Amazon** | Software Developer Intern, Field Innovation, Security Search and Observability (SSO) | SWE | Singapore | — | 🔒 Closed |
 | **AppLovin** | Machine Learning Engineering Intern (2027 Summer Internship) | AI/ML | Singapore | Summer 2027 | 🔒 Closed |
+| **AppLovin** | Product Management Intern (2027 Summer Internship) | Product | Singapore | Summer 2027 | 🔒 Closed |
+| **Barclays** | Electronic Trading Associate Summer Internship Programme 2027 Hong Kong | Quant | Hong Kong, Cheung Kong Center | 2027 | 🔒 Closed |
+| **Barclays** | Quantitative Analytics Associate Off Cycle Internship 2027 Hong Kong | Quant | Hong Kong, Cheung Kong Center | Off Cycle 2027 | 🔒 Closed |
+| **Barclays** | Quantitative Analytics Associate Off Cycle Internship 2027 Singapore | Quant | Singapore, Marina Bay Financial Tower 2 | Off Cycle 2027 | 🔒 Closed |
 | **Bybit** | [Intern] Test Development Engineer Intern | SWE | Hong Kong SAR | — | 🔒 Closed |
 | **Bybit** | Mobile Development Engineer Intern | SWE | Hong Kong SAR, Kuala Lumpur, Malaysia | — | 🔒 Closed |
 | **Bybit** | [Intern] Test Development Engineer Intern | SWE | Hong Kong SAR | — | 🔒 Closed |
+| **Daangn (당근)** | Software Engineer, Android (인턴) | SWE | SEOUL | — | 🔒 Closed |
 | **Daangn (당근)** | Software Engineer, Backend(인턴) - 숏폼 | SWE | SEOUL | — | 🔒 Closed |
 | **Daangn (당근)** | Software Engineer, Backend (인턴) - 서비스 운영 (운영개발) | SWE | SEOUL | — | 🔒 Closed |
 | **FuriosaAI** | [신입/경력] Hardware Engineer (석사/박사) | Hardware | Seoul, South Korea | New Grad | 🔒 Closed |
 | **FuriosaAI** | Systems Software Engineer (신입) | SWE | Seoul, South Korea | New Grad | 🔒 Closed |
 | **HeyGen** | Software Engineer Intern (Winter 2027) | SWE | Toronto, Los Angeles, San Francisco, Toronto, Singapore | Winter 2027 | 🔒 Closed |
+| **HP** | College Intern - Firmware Engineering | Hardware | Singapore, South West, Singapore | — | 🔒 Closed |
 | **HP** | College Intern - Agentic AI Engineering | AI/ML | Singapore, South West, Singapore | — | 🔒 Closed |
+| **Jump Trading** | Campus C++ Software Engineer (Intern) | SWE | Singapore | — | 🔒 Closed |
+| **Jump Trading** | Campus Python Software Engineer (Intern) | SWE | Singapore | — | 🔒 Closed |
+| **KRAFTON** | [AI Frontier Div.] Research Assistant (일본어 능통자, 인턴) | AI/ML | Seoul, Seoul, South Korea | — | 🔒 Closed |
 | **KRAFTON** | [AI Research Div.] AI Companion Team Internship (2년 이상 / 인턴) | AI/ML | Seoul | — | 🔒 Closed |
 | **KRAFTON** | [AI Research Div.] Research Engineer - Vision Language Action Game Agent (2년 이상 / 인턴) | AI/ML | Seoul | — | 🔒 Closed |
 | **Micron** | Intern - Vertical Product Engineer (VPE) | SWE | MSB, Singapore | — | 🔒 Closed |
@@ -191,7 +194,9 @@ Updated **daily** — postings are pulled automatically from company job boards,
 | **Micron** | Intern - HIG HBM Product System Engineering, Media Health Reliability | Hardware | Fab 10A, Singapore | — | 🔒 Closed |
 | **Micron** | Intern - HIG HBM Product & System Engineering, Media Health Reliability | Hardware | Fab 10A, Singapore | — | 🔒 Closed |
 | **Micron** | Intern - MSB Test Engineering | SWE | MSB, Singapore | — | 🔒 Closed |
+| **Micron** | Intern, Facilities AI Engineering | AI/ML | Fab 10N/X, Singapore | — | 🔒 Closed |
 | **Micron** | Intern - Firmware and Product Test Engineer | Hardware | MSB, Singapore | — | 🔒 Closed |
+| **Micron** 🆕 | Intern - Data Scientist | Data | Fab 10A, Singapore | — | 🔒 Closed |
 | **Schonfeld** | 2027 Emerging Markets and Delta One Quantitative Researcher/Strat Intern | Quant | Hong Kong, Hong Kong | 2027 | 🔒 Closed |
 | **Schonfeld** | 2027 Quantitative Research Intern | Quant | Hong Kong, Hong Kong | 2027 | 🔒 Closed |
 | **Stripe** | Software Engineer, New Grad | SWE | Singapore | New Grad | 🔒 Closed |

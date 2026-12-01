@@ -94,7 +94,7 @@
     ],
     "season": "—",
     "url": "https://www.jumptrading.com/hr/job?gh_jid=8027946",
-    "status": "open",
+    "status": "closed",
     "source": "auto",
     "added": "2026-11-13"
   },
@@ -127,7 +127,7 @@
     ],
     "season": "—",
     "url": "https://www.jumptrading.com/hr/job?gh_jid=8027955",
-    "status": "open",
+    "status": "closed",
     "source": "auto",
     "added": "2026-11-13"
   },
@@ -762,7 +762,7 @@
     ],
     "season": "—",
     "url": "https://job-boards.greenhouse.io/krafton/jobs/8908312002",
-    "status": "open",
+    "status": "closed",
     "source": "auto",
     "added": "2026-11-13"
   },
@@ -875,7 +875,7 @@
     ],
     "season": "Summer 2027",
     "url": "https://boards.greenhouse.io/applovin/jobs/4713039006?gh_jid=4713039006",
-    "status": "open",
+    "status": "closed",
     "source": "auto",
     "added": "2026-11-13"
   },
@@ -1276,7 +1276,7 @@
     ],
     "season": "—",
     "url": "https://about.daangn.com?gh_jid=7980543003",
-    "status": "open",
+    "status": "closed",
     "source": "auto",
     "added": "2026-11-13"
   },
@@ -1308,7 +1308,7 @@
     ],
     "season": "2027",
     "url": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Hong-Kong-Cheung-Kong-Center/Electronic-Trading-Associate-Summer-Internship-Programme-2027-Hong-Kong_JR-0000117566",
-    "status": "open",
+    "status": "closed",
     "source": "auto",
     "added": "2026-11-13"
   },
@@ -1324,7 +1324,7 @@
     ],
     "season": "Off Cycle 2027",
     "url": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Hong-Kong-Cheung-Kong-Center/Quantitative-Analytics-Associate-Off-Cycle-Internship-2027-Hong-Kong_JR-0000117565",
-    "status": "open",
+    "status": "closed",
     "source": "auto",
     "added": "2026-11-13"
   },
@@ -1340,7 +1340,7 @@
     ],
     "season": "Off Cycle 2027",
     "url": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Singapore-Marina-Bay-Financial-Tower-2/Quantitative-Analytics-Associate-Off-Cycle-Internship-2027-Singapore_JR-0000117563",
-    "status": "open",
+    "status": "closed",
     "source": "auto",
     "added": "2026-11-13"
   },
@@ -1756,7 +1756,7 @@
     ],
     "season": "—",
     "url": "https://www.amazon.jobs/en/jobs/10544261/software-developer-intern-field-innovation-security-search-and-observability-sso",
-    "status": "open",
+    "status": "closed",
     "source": "auto",
     "added": "2026-11-13"
   },
@@ -1949,7 +1949,7 @@
     ],
     "season": "—",
     "url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Singapore-South-West-Singapore/College-Intern---Firmware-Engineering_UNI5128-1",
-    "status": "open",
+    "status": "closed",
     "source": "auto",
     "added": "2026-11-13"
   },
@@ -2303,7 +2303,7 @@
     ],
     "season": "—",
     "url": "https://micron.wd1.myworkdayjobs.com/External/job/Fab-10NX-Singapore/Intern--Facilities-AI-Engineering_JR111170",
-    "status": "open",
+    "status": "closed",
     "source": "auto",
     "added": "2026-11-20"
   },
@@ -2513,7 +2513,7 @@
     ],
     "season": "—",
     "url": "https://micron.wd1.myworkdayjobs.com/External/job/Fab-10A-Singapore/Intern---Data-Scientist_JR118296",
-    "status": "open",
+    "status": "closed",
     "source": "auto",
     "added": "2026-11-27"
   },
@@ -2564,5 +2564,85 @@
     "status": "open",
     "source": "auto",
     "added": "2026-11-28"
+  },
+  {
+    "company": "Micron",
+    "role": "Intern - HIG-HBM Product System Engineering",
+    "category": "SWE",
+    "locations": [
+      "Fab 10A, Singapore"
+    ],
+    "countries": [
+      "SG"
+    ],
+    "season": "—",
+    "url": "https://micron.wd1.myworkdayjobs.com/External/job/Fab-10A-Singapore/Intern---HIG-HBM-Product-System-Engineering_JR114602",
+    "status": "open",
+    "source": "auto",
+    "added": "2026-12-01"
+  },
+  {
+    "company": "Micron",
+    "role": "Intern - Advanced Packaging Technology Design and Data Analysis",
+    "category": "Data",
+    "locations": [
+      "Fab 10A, Singapore"
+    ],
+    "countries": [
+      "SG"
+    ],
+    "season": "—",
+    "url": "https://micron.wd1.myworkdayjobs.com/External/job/Fab-10A-Singapore/Intern---Advanced-Packaging-Technology-Design-and-Data-Analysis_JR118749",
+    "status": "open",
+    "source": "auto",
+    "added": "2026-12-01"
+  },
+  {
+    "company": "Micron",
+    "role": "Intern - Advanced Packaging Technology Development Process Integration",
+    "category": "SWE",
+    "locations": [
+      "Fab 10A, Singapore"
+    ],
+    "countries": [
+      "SG"
+    ],
+    "season": "—",
+    "url": "https://micron.wd1.myworkdayjobs.com/External/job/Fab-10A-Singapore/Intern---Advanced-Packaging-Technology-Development-Process-Integration_JR118745",
+    "status": "open",
+    "source": "auto",
+    "added": "2026-12-01"
+  },
+  {
+    "company": "Micron",
+    "role": "Intern - HIG HBM Product & System Engineering, Media Health Manufacturing",
+    "category": "SWE",
+    "locations": [
+      "Fab 10A, Singapore"
+    ],
+    "countries": [
+      "SG"
+    ],
+    "season": "—",
+    "url": "https://micron.wd1.myworkdayjobs.com/External/job/Fab-10A-Singapore/Intern---HIG-HBM-Product---System-Engineering--Media-Health-Manufacturing_JR118471",
+    "status": "open",
+    "source": "auto",
+    "added": "2026-12-01"
+  },
+  {
+    "company": "Micron",
+    "role": "Intern - HBM Manufacturing Data Analytics & Automation Technician",
+    "category": "Data",
+    "locations": [
+      "Fab 10A, Singapore"
+    ],
+    "countries": [
+      "SG"
+    ],
+    "season": "—",
+    "url": "https://micron.wd1.myworkdayjobs.com/External/job/Fab-10A-Singapore/Intern---HBM-Manufacturing-Data-Analytics---Automation-Technician_JR118541",
+    "status": "open",
+    "source": "auto",
+    "added": "2026-12-01"
   }
 ]
