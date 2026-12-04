@@ -9,9 +9,9 @@ Updated **daily** — postings are pulled automatically from company job boards,
 **Legend:** 🆕 added in the last 7 days · ⏰ deadline (🔥 = within 7 days) · 🛂 visa info · 🗣 extra language required · 🧪 assessment type — badges appear only when the info is known. Season `—` = not stated in the posting.
 
 <!-- TABLE:START -->
-**120 open** · 165 total · last updated 2026-12-02
+**119 open** · 166 total · last updated 2026-12-04
 
-### 🇭🇰 Hong Kong (46)
+### 🇭🇰 Hong Kong (44)
 
 | Company | Role | Track | Location | Season | Link |
 |---|---|---|---|---|---|
@@ -51,8 +51,6 @@ Updated **daily** — postings are pulled automatically from company job boards,
 | **Point72** | 2027 MI Data Research & AI Intern - APAC | AI/ML | Hong Kong, Singapore, Japan | 2027 | [Apply](https://boards.greenhouse.io/point72/jobs/8899753002?gh_jid=8899753002) |
 | **Point72** | 2027 Trader Summer Intern (12-week program) | Quant | Hong Kong Japan | 2027 | [Apply](https://boards.greenhouse.io/point72/jobs/8932943002?gh_jid=8932943002) |
 | **Point72** | Quantitative Researcher - Intern | Quant | London, Paris, Hong Kong, Tokyo | — | [Apply](https://boards.greenhouse.io/point72/jobs/7297657002?gh_jid=7297657002) |
-| **Schonfeld** | 2027 AI Forward Deployed Engineer Intern | AI/ML | Hong Kong, Hong Kong | 2027 | [Apply](https://job-boards.greenhouse.io/schonfeld/jobs/8311595) |
-| **Schonfeld** | 2027 Index Rebalancing Quantitative Research Intern | Quant | Hong Kong, Hong Kong | 2027 | [Apply](https://job-boards.greenhouse.io/schonfeld/jobs/8311597) |
 | **Schonfeld** | 2027 Quantitative C++ Developer Intern | Quant | Hong Kong, Hong Kong | 2027 | [Apply](https://job-boards.greenhouse.io/schonfeld/jobs/8238451) |
 | **Schonfeld** | 2027 Software Engineering Intern | SWE | Hong Kong, Hong Kong | 2027 | [Apply](https://job-boards.greenhouse.io/schonfeld/jobs/8346891) |
 | **Squarepoint Capital** | Graduate Trading Applications Specialist | Quant | London, Montreal, New York, Houston, Hong Kong | New Grad | [Apply](https://www.squarepoint-capital.com/open-opportunities?id=6100081&gh_jid=6100081) |
@@ -91,8 +89,8 @@ Updated **daily** — postings are pulled automatically from company job boards,
 | **Micron** | Intern- Solutions Engineer | SWE | Fab 10A, Singapore | — | [Apply](https://micron.wd1.myworkdayjobs.com/External/job/Fab-10A-Singapore/Intern--Solutions-Engineer_JR109820) |
 | **Micron** | Intern - MSH Process & Equipment Engineering | Hardware | Fab 10A, Singapore | — | [Apply](https://micron.wd1.myworkdayjobs.com/External/job/Fab-10A-Singapore/Intern---MSH-PEE_JR116666) |
 | **Micron** | Intern - Firmware and Product Test Engineer | Hardware | MSB, Singapore | — | [Apply](https://micron.wd1.myworkdayjobs.com/External/job/MSB-Singapore/Intern---Firmware-and-Product-Test-Engineer_JR117289) |
-| **Micron** 🆕 | Intern - MSB Process & Equipment Engineer | Hardware | MSB, Singapore | — | [Apply](https://micron.wd1.myworkdayjobs.com/External/job/MSB-Singapore/Intern---MSB-Process---Equipment-Engineer_JR110012) |
-| **Micron** 🆕 | Intern – Yield Analysis & AI | AI/ML | Fab 10N/X, Singapore | — | [Apply](https://micron.wd1.myworkdayjobs.com/External/job/Fab-10NX-Singapore/Intern---Yield-Analysis---AI_JR118367) |
+| **Micron** | Intern - MSB Process & Equipment Engineer | Hardware | MSB, Singapore | — | [Apply](https://micron.wd1.myworkdayjobs.com/External/job/MSB-Singapore/Intern---MSB-Process---Equipment-Engineer_JR110012) |
+| **Micron** | Intern – Yield Analysis & AI | AI/ML | Fab 10N/X, Singapore | — | [Apply](https://micron.wd1.myworkdayjobs.com/External/job/Fab-10NX-Singapore/Intern---Yield-Analysis---AI_JR118367) |
 | **Micron** 🆕 | Intern – Process Engineering Technician (CVD) | Hardware | Fab 10N/X, Singapore | — | [Apply](https://micron.wd1.myworkdayjobs.com/External/job/Fab-10NX-Singapore/Intern---Process-Engineering-Technician--CVD-_JR117867) |
 | **Micron** 🆕 | Intern - HIG-HBM Product System Engineering | SWE | Fab 10A, Singapore | — | [Apply](https://micron.wd1.myworkdayjobs.com/External/job/Fab-10A-Singapore/Intern---HIG-HBM-Product-System-Engineering_JR114602) |
 | **Micron** 🆕 | Intern - Advanced Packaging Technology Design and Data Analysis | Data | Fab 10A, Singapore | — | [Apply](https://micron.wd1.myworkdayjobs.com/External/job/Fab-10A-Singapore/Intern---Advanced-Packaging-Technology-Design-and-Data-Analysis_JR118749) |
@@ -129,7 +127,7 @@ Updated **daily** — postings are pulled automatically from company job boards,
 | **Virtu Financial** | 2027 Internship - Quantitative Trading | Quant | Singapore | 2027 | [Apply](https://job-boards.greenhouse.io/virtu/jobs/5208637002) |
 | **Virtu Financial** | 2027 Internship – Software Engineer | SWE | Singapore | 2027 | [Apply](https://job-boards.greenhouse.io/virtu/jobs/5513756002) |
 
-### 🇰🇷 South Korea (19)
+### 🇰🇷 South Korea (20)
 
 | Company | Role | Track | Location | Season | Link |
 |---|---|---|---|---|---|
@@ -139,21 +137,22 @@ Updated **daily** — postings are pulled automatically from company job boards,
 | **Kakao (카카오)** | 생성형 모델 Research Engineer (Post-training) (신입/경력) | AI/ML | 판교 | New Grad | [Apply](https://careers.kakao.com/jobs/P-14581) |
 | **Kakao (카카오)** | LLM Research Engineer (Post-training) (신입/경력) | AI/ML | 판교 | New Grad | [Apply](https://careers.kakao.com/jobs/P-14558) |
 | **Kakao (카카오)** | LLM Research Engineer (Pre-training) (신입/경력) | AI/ML | 판교 | New Grad | [Apply](https://careers.kakao.com/jobs/P-14559) |
-| **Kakao (카카오)** 🆕 | Foundation Model Research Engineer_인턴 | SWE | 판교 | — | [Apply](https://careers.kakao.com/jobs/P-14593) |
-| **Kakao (카카오)** 🆕 | Multimodal LLM Application Research Engineer_인턴 | AI/ML | 판교 | — | [Apply](https://careers.kakao.com/jobs/P-14595) |
+| **Kakao (카카오)** | Foundation Model Research Engineer_인턴 | SWE | 판교 | — | [Apply](https://careers.kakao.com/jobs/P-14593) |
+| **Kakao (카카오)** | Multimodal LLM Application Research Engineer_인턴 | AI/ML | 판교 | — | [Apply](https://careers.kakao.com/jobs/P-14595) |
 | **KRAFTON** | [AI Research Div.] Foundation Model Evaluation Engineer - 독자 AI 파운데이션 모델 (2년 이상 / 인턴) | AI/ML | Seoul | — | [Apply](https://job-boards.greenhouse.io/krafton/jobs/8632414002) |
 | **KRAFTON** | [AI Research Div.] Research Scientist Intern - 독자 AI 파운데이션 모델 (2년 이상 / 인턴) | AI/ML | Seoul | — | [Apply](https://job-boards.greenhouse.io/krafton/jobs/8401231002) |
 | **KRAFTON** | [AI Research Div.] Research Scientist - Specialized Model (2년 이상 / 인턴) | AI/ML | Seoul, Seoul, South Korea | — | [Apply](https://job-boards.greenhouse.io/krafton/jobs/8836426002) |
-| **KRAFTON** 🆕 | [AI Research Div.] Data Project Manager (경력무관 / 인턴) | AI/ML | Seoul, Seoul, South Korea | — | [Apply](https://job-boards.greenhouse.io/krafton/jobs/8798984002) |
+| **KRAFTON** | [AI Research Div.] Data Project Manager (경력무관 / 인턴) | AI/ML | Seoul, Seoul, South Korea | — | [Apply](https://job-boards.greenhouse.io/krafton/jobs/8798984002) |
 | **Moloco** | Machine Learning Engineer Intern (3-month Internship) | AI/ML | Seoul, Korea | — | [Apply](https://job-boards.greenhouse.io/moloco/jobs/8044892003) |
 | **Moloco** | Software Engineer Intern (3 months) | SWE | Seoul, Korea | — | [Apply](https://job-boards.greenhouse.io/moloco/jobs/8007407003) |
-| **Moloco** 🆕 | QA Engineer Intern (3-month Internship) | SWE | Seoul, Korea | — | [Apply](https://job-boards.greenhouse.io/moloco/jobs/8215108003) |
+| **Moloco** | QA Engineer Intern (3-month Internship) | SWE | Seoul, Korea | — | [Apply](https://job-boards.greenhouse.io/moloco/jobs/8215108003) |
 | **NVIDIA** | PhD Researcher Intern, World Foundation Models | SWE | Korea, Seoul | — | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Korea-Seoul/PhD-Researcher-Intern--World-Foundation-Models_JR2028487) |
 | **Palantir** | Forward Deployed Software Engineer, Internship - Commercial | SWE | Seoul, South Korea | — | [Apply](https://jobs.lever.co/palantir/2ad0ab10-34c3-410d-883b-8052864a95cd) |
 | **Palantir** | Forward Deployed Software Engineer, New Grad - Commercial | SWE | Seoul, South Korea | New Grad | [Apply](https://jobs.lever.co/palantir/341d5cae-a473-4813-9a6c-0f67fcc1b253) |
 | **Sendbird** | AI Agent Engineer, Intern | AI/ML | Seoul, South Korea | — | [Apply](https://sendbird.com/careers?gh_jid=8276676002) |
+| **Sendbird** 🆕 | Forward Deployed Product Manager, Intern | Product | Seoul, South Korea | — | [Apply](https://sendbird.com/careers?gh_jid=8276047002) |
 
-<details><summary>🔒 Closed postings (45)</summary>
+<details><summary>🔒 Closed postings (47)</summary>
 
 | Company | Role | Track | Location | Season | Link |
 |---|---|---|---|---|---|
@@ -198,7 +197,9 @@ Updated **daily** — postings are pulled automatically from company job boards,
 | **Micron** | Intern, Facilities AI Engineering | AI/ML | Fab 10N/X, Singapore | — | 🔒 Closed |
 | **Micron** | Intern - Firmware and Product Test Engineer | Hardware | MSB, Singapore | — | 🔒 Closed |
 | **Micron** 🆕 | Intern - Data Scientist | Data | Fab 10A, Singapore | — | 🔒 Closed |
+| **Schonfeld** | 2027 AI Forward Deployed Engineer Intern | AI/ML | Hong Kong, Hong Kong | 2027 | 🔒 Closed |
 | **Schonfeld** | 2027 Emerging Markets and Delta One Quantitative Researcher/Strat Intern | Quant | Hong Kong, Hong Kong | 2027 | 🔒 Closed |
+| **Schonfeld** | 2027 Index Rebalancing Quantitative Research Intern | Quant | Hong Kong, Hong Kong | 2027 | 🔒 Closed |
 | **Schonfeld** | 2027 Quantitative Research Intern | Quant | Hong Kong, Hong Kong | 2027 | 🔒 Closed |
 | **Stripe** | Software Engineer, New Grad | SWE | Singapore | New Grad | 🔒 Closed |
 | **Toss (토스)** | 플랫폼 엔지니어 (인턴십) (Platform Engineer) | SWE | Seoul | — | 🔒 Closed |

@@ -988,7 +988,7 @@
     ],
     "season": "2027",
     "url": "https://job-boards.greenhouse.io/schonfeld/jobs/8311595",
-    "status": "open",
+    "status": "closed",
     "source": "auto",
     "added": "2026-11-13"
   },
@@ -1036,7 +1036,7 @@
     ],
     "season": "2027",
     "url": "https://job-boards.greenhouse.io/schonfeld/jobs/8311597",
-    "status": "open",
+    "status": "closed",
     "source": "auto",
     "added": "2026-11-13"
   },
@@ -2660,5 +2660,21 @@
     "status": "open",
     "source": "auto",
     "added": "2026-12-02"
+  },
+  {
+    "company": "Sendbird",
+    "role": "Forward Deployed Product Manager, Intern",
+    "category": "Product",
+    "locations": [
+      "Seoul, South Korea"
+    ],
+    "countries": [
+      "KR"
+    ],
+    "season": "—",
+    "url": "https://sendbird.com/careers?gh_jid=8276047002",
+    "status": "open",
+    "source": "auto",
+    "added": "2026-12-04"
   }
 ]
