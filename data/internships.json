@@ -649,7 +649,7 @@
     ],
     "season": "2027",
     "url": "https://job-boards.eu.greenhouse.io/imc/jobs/4941206101",
-    "status": "open",
+    "status": "closed",
     "source": "auto",
     "added": "2026-11-13"
   },
@@ -2013,7 +2013,7 @@
     ],
     "season": "—",
     "url": "https://job-boards.eu.greenhouse.io/bybit/jobs/4971542101",
-    "status": "open",
+    "status": "closed",
     "source": "auto",
     "added": "2026-11-13"
   },
@@ -2030,7 +2030,7 @@
     ],
     "season": "—",
     "url": "https://job-boards.eu.greenhouse.io/bybit/jobs/5016935101",
-    "status": "open",
+    "status": "closed",
     "source": "auto",
     "added": "2026-11-13"
   },
@@ -2676,5 +2676,53 @@
     "status": "open",
     "source": "auto",
     "added": "2026-12-04"
+  },
+  {
+    "company": "Bybit",
+    "role": "Backend and AI Agent Development Intern / 后端及AI Agent 开发实习生",
+    "category": "AI/ML",
+    "locations": [
+      "Hong Kong SAR"
+    ],
+    "countries": [
+      "HK"
+    ],
+    "season": "—",
+    "url": "https://job-boards.eu.greenhouse.io/bybit/jobs/5057154101",
+    "status": "open",
+    "source": "auto",
+    "added": "2026-12-08"
+  },
+  {
+    "company": "Bybit",
+    "role": "Test Development Engineer Intern / 测试实习生",
+    "category": "SWE",
+    "locations": [
+      "Hong Kong SAR"
+    ],
+    "countries": [
+      "HK"
+    ],
+    "season": "—",
+    "url": "https://job-boards.eu.greenhouse.io/bybit/jobs/5072032101",
+    "status": "open",
+    "source": "auto",
+    "added": "2026-12-08"
+  },
+  {
+    "company": "Daangn (당근)",
+    "role": "Software Engineer, Machine Learning (인턴) - ML 인프라",
+    "category": "AI/ML",
+    "locations": [
+      "SEOUL"
+    ],
+    "countries": [
+      "KR"
+    ],
+    "season": "—",
+    "url": "https://about.daangn.com?gh_jid=8228207003",
+    "status": "open",
+    "source": "auto",
+    "added": "2026-12-08"
   }
 ]
