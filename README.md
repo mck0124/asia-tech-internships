@@ -9,9 +9,9 @@ Updated **daily** — postings are pulled automatically from company job boards,
 **Legend:** 🆕 added in the last 7 days · ⏰ deadline (🔥 = within 7 days) · 🛂 visa info · 🗣 extra language required · 🧪 assessment type — badges appear only when the info is known. Season `—` = not stated in the posting.
 
 <!-- TABLE:START -->
-**119 open** · 169 total · last updated 2026-12-08
+**116 open** · 170 total · last updated 2026-12-09
 
-### 🇭🇰 Hong Kong (43)
+### 🇭🇰 Hong Kong (42)
 
 | Company | Role | Track | Location | Season | Link |
 |---|---|---|---|---|---|
@@ -23,7 +23,6 @@ Updated **daily** — postings are pulled automatically from company job boards,
 | **DV Trading** | 2027 Quantitative Trader Graduate (DV QES) | Quant | Hong Kong | New Grad 2027 | [Apply](https://job-boards.greenhouse.io/dvtrading/jobs/4691298005) |
 | **DV Trading** | 2027 Software Developer Intern (DV QES) | SWE | Hong Kong | 2027 | [Apply](https://job-boards.greenhouse.io/dvtrading/jobs/4733880005) |
 | **DV Trading** | Quantitative Trading Intern (DV QES) | Quant | Hong Kong | — | [Apply](https://job-boards.greenhouse.io/dvtrading/jobs/4691295005) |
-| **ExodusPoint** | Quantitative Internship – Hong Kong | Quant | Hong Kong | — | [Apply](https://job-boards.greenhouse.io/exoduspoint/jobs/8943351002) |
 | **Flow Traders** | PhD Graduate Quantitative Researcher | Quant | Hong Kong | New Grad | [Apply](https://job-boards.greenhouse.io/flowtraders/jobs/8213037) |
 | **Flow Traders** | Trading Intern | Quant | Hong Kong | — | [Apply](https://job-boards.greenhouse.io/flowtraders/jobs/8102618) |
 | **Jane Street** | Cybersecurity Engineer (New Grad) | SWE | Hong Kong | New Grad | [Apply](https://www.janestreet.com/join-jane-street/position/8842129002/) |
@@ -59,16 +58,14 @@ Updated **daily** — postings are pulled automatically from company job boards,
 | **Tower Research Capital** | Quantitative Researcher Intern, PhD or Postdoc | Quant | Singapore, Hong Kong, Shanghai, Sydney | — | [Apply](https://www.tower-research.com/open-positions/?gh_jid=8168634) |
 | **Tower Research Capital** | Software Engineer, C++ - Graduate Opportunity | SWE | Hong Kong, Singapore | New Grad | [Apply](https://www.tower-research.com/open-positions/?gh_jid=8245433) |
 
-### 🇸🇬 Singapore (62)
+### 🇸🇬 Singapore (59)
 
 | Company | Role | Track | Location | Season | Link |
 |---|---|---|---|---|---|
 | **Amazon** | Data Center Infrastructure Engineering Intern, Colocation Regional Engineering | Hardware | Singapore | — | [Apply](https://www.amazon.jobs/en/jobs/10507775/data-center-infrastructure-engineering-intern-colocation-regional-engineering) |
 | **Amazon** | Control Engineer Intern, AWS Data Center Controls Deployment & Services team | Hardware | Singapore | — | [Apply](https://www.amazon.jobs/en/jobs/10579407/control-engineer-intern-aws-data-center-controls-deployment-services-team) |
 | **Citi** | Technology- Application Development, Summer Analyst, Singapore 2027 | SWE | Singapore  Singapore | 2027 | [Apply](https://citi.wd5.myworkdayjobs.com/2/job/Singapore--Singapore/Technology--Application-Development--Summer-Analyst--Singapore-2027--_261005873) |
-| **Coinbase** | Software Engineer Intern | SWE | Hybrid - Singapore | — | [Apply](https://www.coinbase.com/careers/positions/8175873?gh_jid=8175873) |
 | **Deutsche Bank** | Technology intern - YTP | SWE | Singapore, One Raffles Quay | — | [Apply](https://db.wd3.myworkdayjobs.com/DBWebsite/job/Singapore-One-Raffles-Quay/Technology-intern---YTP_R0453251) |
-| **DRW** | Quantitative Research Intern | Quant | Singapore | — | [Apply](https://job-boards.greenhouse.io/drweng/jobs/8014915) |
 | **Grab** | Intern, Software Engineer - Backend | SWE | Singapore, sg | — | [Apply](https://jobs.smartrecruiters.com/Grab/744000155671079) |
 | **HP** | College Intern - Data Science | Data | Singapore, South West, Singapore | — | [Apply](https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Singapore-South-West-Singapore/College-Intern---Data-Science_UNI4644-2) |
 | **HP** | College Intern – Hardware Test Automation & AI Engineer | AI/ML | Singapore, South West, Singapore | — | [Apply](https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Singapore-South-West-Singapore/College-Intern---Hardware-Test-Automation---AI-Engineer_UNI4954-1) |
@@ -91,11 +88,11 @@ Updated **daily** — postings are pulled automatically from company job boards,
 | **Micron** | Intern - MSB Process & Equipment Engineer | Hardware | MSB, Singapore | — | [Apply](https://micron.wd1.myworkdayjobs.com/External/job/MSB-Singapore/Intern---MSB-Process---Equipment-Engineer_JR110012) |
 | **Micron** | Intern – Yield Analysis & AI | AI/ML | Fab 10N/X, Singapore | — | [Apply](https://micron.wd1.myworkdayjobs.com/External/job/Fab-10NX-Singapore/Intern---Yield-Analysis---AI_JR118367) |
 | **Micron** | Intern – Process Engineering Technician (CVD) | Hardware | Fab 10N/X, Singapore | — | [Apply](https://micron.wd1.myworkdayjobs.com/External/job/Fab-10NX-Singapore/Intern---Process-Engineering-Technician--CVD-_JR117867) |
-| **Micron** 🆕 | Intern - HIG-HBM Product System Engineering | SWE | Fab 10A, Singapore | — | [Apply](https://micron.wd1.myworkdayjobs.com/External/job/Fab-10A-Singapore/Intern---HIG-HBM-Product-System-Engineering_JR114602) |
-| **Micron** 🆕 | Intern - Advanced Packaging Technology Design and Data Analysis | Data | Fab 10A, Singapore | — | [Apply](https://micron.wd1.myworkdayjobs.com/External/job/Fab-10A-Singapore/Intern---Advanced-Packaging-Technology-Design-and-Data-Analysis_JR118749) |
-| **Micron** 🆕 | Intern - Advanced Packaging Technology Development Process Integration | SWE | Fab 10A, Singapore | — | [Apply](https://micron.wd1.myworkdayjobs.com/External/job/Fab-10A-Singapore/Intern---Advanced-Packaging-Technology-Development-Process-Integration_JR118745) |
-| **Micron** 🆕 | Intern - HIG HBM Product & System Engineering, Media Health Manufacturing | SWE | Fab 10A, Singapore | — | [Apply](https://micron.wd1.myworkdayjobs.com/External/job/Fab-10A-Singapore/Intern---HIG-HBM-Product---System-Engineering--Media-Health-Manufacturing_JR118471) |
-| **Micron** 🆕 | Intern - HBM Manufacturing Data Analytics & Automation Technician | Data | Fab 10A, Singapore | — | [Apply](https://micron.wd1.myworkdayjobs.com/External/job/Fab-10A-Singapore/Intern---HBM-Manufacturing-Data-Analytics---Automation-Technician_JR118541) |
+| **Micron** | Intern - HIG-HBM Product System Engineering | SWE | Fab 10A, Singapore | — | [Apply](https://micron.wd1.myworkdayjobs.com/External/job/Fab-10A-Singapore/Intern---HIG-HBM-Product-System-Engineering_JR114602) |
+| **Micron** | Intern - Advanced Packaging Technology Design and Data Analysis | Data | Fab 10A, Singapore | — | [Apply](https://micron.wd1.myworkdayjobs.com/External/job/Fab-10A-Singapore/Intern---Advanced-Packaging-Technology-Design-and-Data-Analysis_JR118749) |
+| **Micron** | Intern - Advanced Packaging Technology Development Process Integration | SWE | Fab 10A, Singapore | — | [Apply](https://micron.wd1.myworkdayjobs.com/External/job/Fab-10A-Singapore/Intern---Advanced-Packaging-Technology-Development-Process-Integration_JR118745) |
+| **Micron** | Intern - HIG HBM Product & System Engineering, Media Health Manufacturing | SWE | Fab 10A, Singapore | — | [Apply](https://micron.wd1.myworkdayjobs.com/External/job/Fab-10A-Singapore/Intern---HIG-HBM-Product---System-Engineering--Media-Health-Manufacturing_JR118471) |
+| **Micron** | Intern - HBM Manufacturing Data Analytics & Automation Technician | Data | Fab 10A, Singapore | — | [Apply](https://micron.wd1.myworkdayjobs.com/External/job/Fab-10A-Singapore/Intern---HBM-Manufacturing-Data-Analytics---Automation-Technician_JR118541) |
 | **NVIDIA** | Research Intern, Robotics - 2027 | AI/ML | Singapore, Pasir Panjang | 2027 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Singapore-Pasir-Panjang/Research-Intern--Robotics---2027_JR2028499) |
 | **NVIDIA** | Research Intern, Robotics — NVIDIA Research | AI/ML | Singapore, Pasir Panjang | — | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Singapore-Pasir-Panjang/Research-Intern--Robotics---NVIDIA-Research_JR2028498) |
 | **Palantir** | Software Engineer, Internship | SWE | Singapore, Singapore | — | [Apply](https://jobs.lever.co/palantir/3531977a-9b2f-40a0-a486-4eeb38e75fc1) |
@@ -104,7 +101,6 @@ Updated **daily** — postings are pulled automatically from company job boards,
 | **PayPal** | Software Engineer Intern - Backend | SWE | Central Singapore, Singapore | — | [Apply](https://paypal.wd1.myworkdayjobs.com/jobs/job/Central-Singapore-Singapore/Software-Engineer-Intern---Backend_R0138931) |
 | **PayPal** | Full Stack Software Engineer Intern | SWE | Central Singapore, Singapore | — | [Apply](https://paypal.wd1.myworkdayjobs.com/jobs/job/Central-Singapore-Singapore/Full-Stack-Software-Engineer-Intern_R0138930) |
 | **Point72** | 2027 MI Data Research & AI Intern - APAC | AI/ML | Hong Kong, Singapore, Japan | 2027 | [Apply](https://boards.greenhouse.io/point72/jobs/8899753002?gh_jid=8899753002) |
-| **Salesforce** | Summer 2027 Intern - AI Research | AI/ML | Singapore - Singapore | Summer 2027 | [Apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Singapore---Singapore/XMLNAME-2025-PhD-Intern---AI-Research--Singapore_JR267880-2) |
 | **Schonfeld** | 2027 Enterprise Data Intern | Data | Singapore, Central, Singapore | 2027 | [Apply](https://job-boards.greenhouse.io/schonfeld/jobs/8356741) |
 | **Schonfeld** | 2027 Software Engineering Intern | SWE | Singapore, Central, Singapore | 2027 | [Apply](https://job-boards.greenhouse.io/schonfeld/jobs/8356747) |
 | **Sierra** | Software Engineer, Agent (New Grad 2027) | SWE | Singapore | New Grad 2027 | [Apply](https://jobs.ashbyhq.com/Sierra/79953d72-60d4-43e0-8c8c-6eccda422dce) |
@@ -126,11 +122,12 @@ Updated **daily** — postings are pulled automatically from company job boards,
 | **Virtu Financial** | 2027 Internship - Quantitative Trading | Quant | Singapore | 2027 | [Apply](https://job-boards.greenhouse.io/virtu/jobs/5208637002) |
 | **Virtu Financial** | 2027 Internship – Software Engineer | SWE | Singapore | 2027 | [Apply](https://job-boards.greenhouse.io/virtu/jobs/5513756002) |
 
-### 🇰🇷 South Korea (21)
+### 🇰🇷 South Korea (22)
 
 | Company | Role | Track | Location | Season | Link |
 |---|---|---|---|---|---|
 | **NAVER** | [네이버웹툰] AI Engineer (체험형 인턴)<br>🔥 2026-12-13 | AI/ML | Seongnam (Pangyo), Korea | — | [Apply](https://recruit.navercorp.com/rcrt/view.do?annoId=30005739) |
+| **NAVER** 🆕 | [네이버웹툰] 캐릭터 AI 모델 기획 및 테스트 (체험형 인턴)<br>⏰ 2026-12-22 | AI/ML | Seongnam (Pangyo), Korea | — | [Apply](https://recruit.navercorp.com/rcrt/view.do?annoId=30005802) |
 | **Daangn (당근)** 🆕 | Software Engineer, Backend (인턴) - 서비스 코어 (지도) | SWE | SEOUL | — | [Apply](https://about.daangn.com?gh_jid=8220771003) |
 | **Daangn (당근)** 🆕 | Software Engineer, Machine Learning (인턴) - ML 인프라 | AI/ML | SEOUL | — | [Apply](https://about.daangn.com?gh_jid=8228207003) |
 | **FuriosaAI** | Algorithm - AI Research Engineer Intern | AI/ML | Seoul, South Korea | — | [Apply](https://furiosa.ai/careers?gh_jid=4005768201) |
@@ -152,7 +149,7 @@ Updated **daily** — postings are pulled automatically from company job boards,
 | **Sendbird** | AI Agent Engineer, Intern | AI/ML | Seoul, South Korea | — | [Apply](https://sendbird.com/careers?gh_jid=8276676002) |
 | **Sendbird** 🆕 | Forward Deployed Product Manager, Intern | Product | Seoul, South Korea | — | [Apply](https://sendbird.com/careers?gh_jid=8276047002) |
 
-<details><summary>🔒 Closed postings (50)</summary>
+<details><summary>🔒 Closed postings (54)</summary>
 
 | Company | Role | Track | Location | Season | Link |
 |---|---|---|---|---|---|
@@ -173,9 +170,12 @@ Updated **daily** — postings are pulled automatically from company job boards,
 | **Bybit** | [Intern] Test Development Engineer Intern | SWE | Hong Kong SAR | — | 🔒 Closed |
 | **Bybit** | Mobile Development Engineer Intern | SWE | Hong Kong SAR, Kuala Lumpur, Malaysia | — | 🔒 Closed |
 | **Bybit** | [Intern] Test Development Engineer Intern | SWE | Hong Kong SAR, Kuala Lumpur, Malaysia | — | 🔒 Closed |
+| **Coinbase** | Software Engineer Intern | SWE | Hybrid - Singapore | — | 🔒 Closed |
 | **Daangn (당근)** | Software Engineer, Android (인턴) | SWE | SEOUL | — | 🔒 Closed |
 | **Daangn (당근)** | Software Engineer, Backend(인턴) - 숏폼 | SWE | SEOUL | — | 🔒 Closed |
 | **Daangn (당근)** | Software Engineer, Backend (인턴) - 서비스 운영 (운영개발) | SWE | SEOUL | — | 🔒 Closed |
+| **DRW** | Quantitative Research Intern | Quant | Singapore | — | 🔒 Closed |
+| **ExodusPoint** | Quantitative Internship – Hong Kong | Quant | Hong Kong | — | 🔒 Closed |
 | **FuriosaAI** | [신입/경력] Hardware Engineer (석사/박사) | Hardware | Seoul, South Korea | New Grad | 🔒 Closed |
 | **FuriosaAI** | Systems Software Engineer (신입) | SWE | Seoul, South Korea | New Grad | 🔒 Closed |
 | **HeyGen** | Software Engineer Intern (Winter 2027) | SWE | Toronto, Los Angeles, San Francisco, Toronto, Singapore | Winter 2027 | 🔒 Closed |
@@ -200,6 +200,7 @@ Updated **daily** — postings are pulled automatically from company job boards,
 | **Micron** | Intern, Facilities AI Engineering | AI/ML | Fab 10N/X, Singapore | — | 🔒 Closed |
 | **Micron** | Intern - Firmware and Product Test Engineer | Hardware | MSB, Singapore | — | 🔒 Closed |
 | **Micron** | Intern - Data Scientist | Data | Fab 10A, Singapore | — | 🔒 Closed |
+| **Salesforce** | Summer 2027 Intern - AI Research | AI/ML | Singapore - Singapore | Summer 2027 | 🔒 Closed |
 | **Schonfeld** | 2027 AI Forward Deployed Engineer Intern | AI/ML | Hong Kong, Hong Kong | 2027 | 🔒 Closed |
 | **Schonfeld** | 2027 Emerging Markets and Delta One Quantitative Researcher/Strat Intern | Quant | Hong Kong, Hong Kong | 2027 | 🔒 Closed |
 | **Schonfeld** | 2027 Index Rebalancing Quantitative Research Intern | Quant | Hong Kong, Hong Kong | 2027 | 🔒 Closed |

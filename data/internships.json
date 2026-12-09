@@ -371,7 +371,7 @@
     ],
     "season": "—",
     "url": "https://job-boards.greenhouse.io/drweng/jobs/8014915",
-    "status": "open",
+    "status": "closed",
     "source": "auto",
     "added": "2026-11-13"
   },
@@ -891,7 +891,7 @@
     ],
     "season": "—",
     "url": "https://www.coinbase.com/careers/positions/8175873?gh_jid=8175873",
-    "status": "open",
+    "status": "closed",
     "source": "auto",
     "added": "2026-11-13"
   },
@@ -2063,7 +2063,7 @@
     ],
     "season": "—",
     "url": "https://job-boards.greenhouse.io/exoduspoint/jobs/8943351002",
-    "status": "open",
+    "status": "closed",
     "source": "auto",
     "added": "2026-11-14"
   },
@@ -2239,7 +2239,7 @@
     ],
     "season": "Summer 2027",
     "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Singapore---Singapore/XMLNAME-2025-PhD-Intern---AI-Research--Singapore_JR267880-2",
-    "status": "open",
+    "status": "closed",
     "source": "auto",
     "added": "2026-11-19"
   },
@@ -2724,5 +2724,22 @@
     "status": "open",
     "source": "auto",
     "added": "2026-12-08"
+  },
+  {
+    "company": "NAVER",
+    "role": "[네이버웹툰] 캐릭터 AI 모델 기획 및 테스트 (체험형 인턴)",
+    "category": "AI/ML",
+    "locations": [
+      "Seongnam (Pangyo), Korea"
+    ],
+    "countries": [
+      "KR"
+    ],
+    "season": "—",
+    "url": "https://recruit.navercorp.com/rcrt/view.do?annoId=30005802",
+    "status": "open",
+    "source": "auto",
+    "deadline": "2026-12-22",
+    "added": "2026-12-09"
   }
 ]
