@@ -2741,5 +2741,21 @@
     "source": "auto",
     "deadline": "2026-12-22",
     "added": "2026-12-09"
+  },
+  {
+    "company": "Daangn (당근)",
+    "role": "Software Engineer, Frontend (인턴) - 중고차",
+    "category": "SWE",
+    "locations": [
+      "SEOUL"
+    ],
+    "countries": [
+      "KR"
+    ],
+    "season": "—",
+    "url": "https://about.daangn.com?gh_jid=6338693003",
+    "status": "open",
+    "source": "auto",
+    "added": "2026-12-10"
   }
 ]
