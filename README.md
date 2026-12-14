@@ -9,7 +9,7 @@ Updated **daily** — postings are pulled automatically from company job boards,
 **Legend:** 🆕 added in the last 7 days · ⏰ deadline (🔥 = within 7 days) · 🛂 visa info · 🗣 extra language required · 🧪 assessment type — badges appear only when the info is known. Season `—` = not stated in the posting.
 
 <!-- TABLE:START -->
-**116 open** · 171 total · last updated 2026-12-13
+**114 open** · 171 total · last updated 2026-12-14
 
 ### 🇭🇰 Hong Kong (41)
 
@@ -57,7 +57,7 @@ Updated **daily** — postings are pulled automatically from company job boards,
 | **Tower Research Capital** | Quantitative Researcher Intern, PhD or Postdoc | Quant | Singapore, Hong Kong, Shanghai, Sydney | — | [Apply](https://www.tower-research.com/open-positions/?gh_jid=8168634) |
 | **Tower Research Capital** | Software Engineer, C++ - Graduate Opportunity | SWE | Hong Kong, Singapore | New Grad | [Apply](https://www.tower-research.com/open-positions/?gh_jid=8245433) |
 
-### 🇸🇬 Singapore (59)
+### 🇸🇬 Singapore (58)
 
 | Company | Role | Track | Location | Season | Link |
 |---|---|---|---|---|---|
@@ -65,7 +65,6 @@ Updated **daily** — postings are pulled automatically from company job boards,
 | **Amazon** | Control Engineer Intern, AWS Data Center Controls Deployment & Services team | Hardware | Singapore | — | [Apply](https://www.amazon.jobs/en/jobs/10579407/control-engineer-intern-aws-data-center-controls-deployment-services-team) |
 | **Citi** | Technology- Application Development, Summer Analyst, Singapore 2027 | SWE | Singapore  Singapore | 2027 | [Apply](https://citi.wd5.myworkdayjobs.com/2/job/Singapore--Singapore/Technology--Application-Development--Summer-Analyst--Singapore-2027--_261005873) |
 | **Deutsche Bank** | Technology intern - YTP | SWE | Singapore, One Raffles Quay | — | [Apply](https://db.wd3.myworkdayjobs.com/DBWebsite/job/Singapore-One-Raffles-Quay/Technology-intern---YTP_R0453251) |
-| **Grab** | Intern, Software Engineer - Backend | SWE | Singapore, sg | — | [Apply](https://jobs.smartrecruiters.com/Grab/744000155671079) |
 | **HP** | College Intern - Data Science | Data | Singapore, South West, Singapore | — | [Apply](https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Singapore-South-West-Singapore/College-Intern---Data-Science_UNI4644-2) |
 | **HP** | College Intern – Hardware Test Automation & AI Engineer | AI/ML | Singapore, South West, Singapore | — | [Apply](https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Singapore-South-West-Singapore/College-Intern---Hardware-Test-Automation---AI-Engineer_UNI4954-1) |
 | **HP** | College Intern - Electrical Hardware Engineering | Hardware | Singapore, South West, Singapore | — | [Apply](https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Singapore-South-West-Singapore/College-Intern---Electrical-Hardware-Engineering_UNI4952) |
@@ -121,11 +120,10 @@ Updated **daily** — postings are pulled automatically from company job boards,
 | **Virtu Financial** | 2027 Internship - Quantitative Trading | Quant | Singapore | 2027 | [Apply](https://job-boards.greenhouse.io/virtu/jobs/5208637002) |
 | **Virtu Financial** | 2027 Internship – Software Engineer | SWE | Singapore | 2027 | [Apply](https://job-boards.greenhouse.io/virtu/jobs/5513756002) |
 
-### 🇰🇷 South Korea (23)
+### 🇰🇷 South Korea (22)
 
 | Company | Role | Track | Location | Season | Link |
 |---|---|---|---|---|---|
-| **NAVER** | [네이버웹툰] AI Engineer (체험형 인턴)<br>🔥 2026-12-13 | AI/ML | Seongnam (Pangyo), Korea | — | [Apply](https://recruit.navercorp.com/rcrt/view.do?annoId=30005739) |
 | **NAVER** 🆕 | [네이버웹툰] 캐릭터 AI 모델 기획 및 테스트 (체험형 인턴)<br>⏰ 2026-12-22 | AI/ML | Seongnam (Pangyo), Korea | — | [Apply](https://recruit.navercorp.com/rcrt/view.do?annoId=30005802) |
 | **Daangn (당근)** | Software Engineer, Backend (인턴) - 서비스 코어 (지도) | SWE | SEOUL | — | [Apply](https://about.daangn.com?gh_jid=8220771003) |
 | **Daangn (당근)** 🆕 | Software Engineer, Machine Learning (인턴) - ML 인프라 | AI/ML | SEOUL | — | [Apply](https://about.daangn.com?gh_jid=8228207003) |
@@ -149,11 +147,12 @@ Updated **daily** — postings are pulled automatically from company job boards,
 | **Sendbird** | AI Agent Engineer, Intern | AI/ML | Seoul, South Korea | — | [Apply](https://sendbird.com/careers?gh_jid=8276676002) |
 | **Sendbird** | Forward Deployed Product Manager, Intern | Product | Seoul, South Korea | — | [Apply](https://sendbird.com/careers?gh_jid=8276047002) |
 
-<details><summary>🔒 Closed postings (55)</summary>
+<details><summary>🔒 Closed postings (57)</summary>
 
 | Company | Role | Track | Location | Season | Link |
 |---|---|---|---|---|---|
 | **NAVER** | [NAVER] 음성번역 품질 평가/멀티모달 번역 연구 (인턴)<br>⏰ 2026-11-13 | AI/ML | Seongnam (Pangyo), Korea | — | 🔒 Closed |
+| **NAVER** | [네이버웹툰] AI Engineer (체험형 인턴)<br>⏰ 2026-12-13 | AI/ML | Seongnam (Pangyo), Korea | — | 🔒 Closed |
 | **AIA** | AI Engineering Intern | AI/ML | Singapore, SG-AIA Singapore | — | 🔒 Closed |
 | **AIA** | Advanced Operations Solutions (Systems), Intern | SWE | Singapore, SG-AIA Singapore | — | 🔒 Closed |
 | **AIA** | Security Awareness Intern | SWE | Singapore, SG-AIA Singapore | — | 🔒 Closed |
@@ -179,6 +178,7 @@ Updated **daily** — postings are pulled automatically from company job boards,
 | **ExodusPoint** | Quantitative Internship – Hong Kong | Quant | Hong Kong | — | 🔒 Closed |
 | **FuriosaAI** | [신입/경력] Hardware Engineer (석사/박사) | Hardware | Seoul, South Korea | New Grad | 🔒 Closed |
 | **FuriosaAI** | Systems Software Engineer (신입) | SWE | Seoul, South Korea | New Grad | 🔒 Closed |
+| **Grab** | Intern, Software Engineer - Backend | SWE | Singapore, sg | — | 🔒 Closed |
 | **HeyGen** | Software Engineer Intern (Winter 2027) | SWE | Toronto, Los Angeles, San Francisco, Toronto, Singapore | Winter 2027 | 🔒 Closed |
 | **HP** | College Intern - Firmware Engineering | Hardware | Singapore, South West, Singapore | — | 🔒 Closed |
 | **HP** | College Intern - Agentic AI Engineering | AI/ML | Singapore, South West, Singapore | — | 🔒 Closed |
