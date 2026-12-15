@@ -160,7 +160,7 @@
     ],
     "season": "—",
     "url": "https://www.jumptrading.com/hr/job?gh_jid=8027939",
-    "status": "open",
+    "status": "closed",
     "source": "auto",
     "added": "2026-11-13"
   },
@@ -177,7 +177,7 @@
     ],
     "season": "—",
     "url": "https://www.jumptrading.com/hr/job?gh_jid=8027900",
-    "status": "open",
+    "status": "closed",
     "source": "auto",
     "added": "2026-11-13"
   },
@@ -194,7 +194,7 @@
     ],
     "season": "Winter 2027",
     "url": "https://www.jumptrading.com/hr/job?gh_jid=8027898",
-    "status": "open",
+    "status": "closed",
     "source": "auto",
     "added": "2026-11-13"
   },
@@ -227,7 +227,7 @@
     ],
     "season": "—",
     "url": "https://www.jumptrading.com/hr/job?gh_jid=8027922",
-    "status": "open",
+    "status": "closed",
     "source": "auto",
     "added": "2026-11-13"
   },
@@ -665,7 +665,7 @@
     ],
     "season": "—",
     "url": "https://stripe.com/jobs/search?gh_jid=8186367",
-    "status": "open",
+    "status": "closed",
     "source": "auto",
     "added": "2026-11-13"
   },
@@ -2239,7 +2239,7 @@
     ],
     "season": "Summer 2027",
     "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Singapore---Singapore/XMLNAME-2025-PhD-Intern---AI-Research--Singapore_JR267880-2",
-    "status": "closed",
+    "status": "open",
     "source": "auto",
     "added": "2026-11-19"
   },
@@ -2757,5 +2757,21 @@
     "status": "open",
     "source": "auto",
     "added": "2026-12-10"
+  },
+  {
+    "company": "Bybit",
+    "role": "Test Development Engineer Intern - Trading Engine",
+    "category": "Quant",
+    "locations": [
+      "Hong Kong SAR"
+    ],
+    "countries": [
+      "HK"
+    ],
+    "season": "—",
+    "url": "https://job-boards.eu.greenhouse.io/bybit/jobs/5078871101",
+    "status": "open",
+    "source": "auto",
+    "added": "2026-12-15"
   }
 ]
