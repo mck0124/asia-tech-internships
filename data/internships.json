@@ -2773,5 +2773,21 @@
     "status": "open",
     "source": "auto",
     "added": "2026-12-15"
+  },
+  {
+    "company": "Daangn (당근)",
+    "role": "[2027 당근 ML] Software Engineer, Machine Learning (석사, 신입)",
+    "category": "AI/ML",
+    "locations": [
+      "SEOUL"
+    ],
+    "countries": [
+      "KR"
+    ],
+    "season": "New Grad 2027",
+    "url": "https://about.daangn.com?gh_jid=8235601003",
+    "status": "open",
+    "source": "auto",
+    "added": "2026-12-16"
   }
 ]
