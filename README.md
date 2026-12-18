@@ -9,7 +9,7 @@ Updated **daily** — postings are pulled automatically from company job boards,
 **Legend:** 🆕 added in the last 7 days · ⏰ deadline (🔥 = within 7 days) · 🛂 visa info · 🗣 extra language required · 🧪 assessment type — badges appear only when the info is known. Season `—` = not stated in the posting.
 
 <!-- TABLE:START -->
-**112 open** · 173 total · last updated 2026-12-17
+**111 open** · 173 total · last updated 2026-12-18
 
 ### 🇭🇰 Hong Kong (39)
 
@@ -117,14 +117,14 @@ Updated **daily** — postings are pulled automatically from company job boards,
 | **Virtu Financial** | 2027 Internship - Quantitative Trading | Quant | Singapore | 2027 | [Apply](https://job-boards.greenhouse.io/virtu/jobs/5208637002) |
 | **Virtu Financial** | 2027 Internship – Software Engineer | SWE | Singapore | 2027 | [Apply](https://job-boards.greenhouse.io/virtu/jobs/5513756002) |
 
-### 🇰🇷 South Korea (23)
+### 🇰🇷 South Korea (22)
 
 | Company | Role | Track | Location | Season | Link |
 |---|---|---|---|---|---|
 | **NAVER** | [네이버웹툰] 캐릭터 AI 모델 기획 및 테스트 (체험형 인턴)<br>🔥 2026-12-22 | AI/ML | Seongnam (Pangyo), Korea | — | [Apply](https://recruit.navercorp.com/rcrt/view.do?annoId=30005802) |
 | **Daangn (당근)** | Software Engineer, Backend (인턴) - 서비스 코어 (지도) | SWE | SEOUL | — | [Apply](https://about.daangn.com?gh_jid=8220771003) |
 | **Daangn (당근)** | Software Engineer, Machine Learning (인턴) - ML 인프라 | AI/ML | SEOUL | — | [Apply](https://about.daangn.com?gh_jid=8228207003) |
-| **Daangn (당근)** 🆕 | Software Engineer, Frontend (인턴) - 중고차 | SWE | SEOUL | — | [Apply](https://about.daangn.com?gh_jid=6338693003) |
+| **Daangn (당근)** | Software Engineer, Frontend (인턴) - 중고차 | SWE | SEOUL | — | [Apply](https://about.daangn.com?gh_jid=6338693003) |
 | **Daangn (당근)** 🆕 | [2027 당근 ML] Software Engineer, Machine Learning (석사, 신입) | AI/ML | SEOUL | New Grad 2027 | [Apply](https://about.daangn.com?gh_jid=8235601003) |
 | **FuriosaAI** | Algorithm - AI Research Engineer Intern | AI/ML | Seoul, South Korea | — | [Apply](https://furiosa.ai/careers?gh_jid=4005768201) |
 | **Kakao (카카오)** | 생성형 모델 Research Engineer (Post-training) (신입/경력) | AI/ML | 판교 | New Grad | [Apply](https://careers.kakao.com/jobs/P-14581) |
@@ -134,7 +134,6 @@ Updated **daily** — postings are pulled automatically from company job boards,
 | **Kakao (카카오)** | Multimodal LLM Application Research Engineer_인턴 | AI/ML | 판교 | — | [Apply](https://careers.kakao.com/jobs/P-14595) |
 | **KRAFTON** | [AI Research Div.] Foundation Model Evaluation Engineer - 독자 AI 파운데이션 모델 (2년 이상 / 인턴) | AI/ML | Seoul | — | [Apply](https://job-boards.greenhouse.io/krafton/jobs/8632414002) |
 | **KRAFTON** | [AI Research Div.] Research Scientist Intern - 독자 AI 파운데이션 모델 (2년 이상 / 인턴) | AI/ML | Seoul | — | [Apply](https://job-boards.greenhouse.io/krafton/jobs/8401231002) |
-| **KRAFTON** | [AI Research Div.] Research Scientist - Specialized Model (2년 이상 / 인턴) | AI/ML | Seoul, Seoul, South Korea | — | [Apply](https://job-boards.greenhouse.io/krafton/jobs/8836426002) |
 | **KRAFTON** | [AI Research Div.] Data Project Manager (경력무관 / 인턴) | AI/ML | Seoul, Seoul, South Korea | — | [Apply](https://job-boards.greenhouse.io/krafton/jobs/8798984002) |
 | **Moloco** | Machine Learning Engineer Intern (3-month Internship) | AI/ML | Seoul, Korea | — | [Apply](https://job-boards.greenhouse.io/moloco/jobs/8044892003) |
 | **Moloco** | Software Engineer Intern (3 months) | SWE | Seoul, Korea | — | [Apply](https://job-boards.greenhouse.io/moloco/jobs/8007407003) |
@@ -145,7 +144,7 @@ Updated **daily** — postings are pulled automatically from company job boards,
 | **Sendbird** | AI Agent Engineer, Intern | AI/ML | Seoul, South Korea | — | [Apply](https://sendbird.com/careers?gh_jid=8276676002) |
 | **Sendbird** | Forward Deployed Product Manager, Intern | Product | Seoul, South Korea | — | [Apply](https://sendbird.com/careers?gh_jid=8276047002) |
 
-<details><summary>🔒 Closed postings (61)</summary>
+<details><summary>🔒 Closed postings (62)</summary>
 
 | Company | Role | Track | Location | Season | Link |
 |---|---|---|---|---|---|
@@ -192,6 +191,7 @@ Updated **daily** — postings are pulled automatically from company job boards,
 | **KRAFTON** | [AI Frontier Div.] Research Assistant (일본어 능통자, 인턴) | AI/ML | Seoul, Seoul, South Korea | — | 🔒 Closed |
 | **KRAFTON** | [AI Research Div.] AI Companion Team Internship (2년 이상 / 인턴) | AI/ML | Seoul | — | 🔒 Closed |
 | **KRAFTON** | [AI Research Div.] Research Engineer - Vision Language Action Game Agent (2년 이상 / 인턴) | AI/ML | Seoul | — | 🔒 Closed |
+| **KRAFTON** | [AI Research Div.] Research Scientist - Specialized Model (2년 이상 / 인턴) | AI/ML | Seoul, Seoul, South Korea | — | 🔒 Closed |
 | **Micron** | Intern - Vertical Product Engineer (VPE) | SWE | MSB, Singapore | — | 🔒 Closed |
 | **Micron** | Intern - Product Development Engineer | SWE | MSB, Singapore | — | 🔒 Closed |
 | **Micron** | Intern - AI Product Management | Product | Fab 10A, Singapore | — | 🔒 Closed |
