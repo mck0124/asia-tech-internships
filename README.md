@@ -9,7 +9,7 @@ Updated **daily** — postings are pulled automatically from company job boards,
 **Legend:** 🆕 added in the last 7 days · ⏰ deadline (🔥 = within 7 days) · 🛂 visa info · 🗣 extra language required · 🧪 assessment type — badges appear only when the info is known. Season `—` = not stated in the posting.
 
 <!-- TABLE:START -->
-**111 open** · 173 total · last updated 2026-12-18
+**111 open** · 175 total · last updated 2026-12-19
 
 ### 🇭🇰 Hong Kong (39)
 
@@ -18,6 +18,7 @@ Updated **daily** — postings are pulled automatically from company job boards,
 | **Bybit** | Backend and AI Agent Development Intern / 后端及AI Agent 开发实习生 | AI/ML | Hong Kong SAR | — | [Apply](https://job-boards.eu.greenhouse.io/bybit/jobs/5057154101) |
 | **Bybit** | Test Development Engineer Intern / 测试实习生 | SWE | Hong Kong SAR | — | [Apply](https://job-boards.eu.greenhouse.io/bybit/jobs/5072032101) |
 | **Bybit** 🆕 | Test Development Engineer Intern - Trading Engine | Quant | Hong Kong SAR | — | [Apply](https://job-boards.eu.greenhouse.io/bybit/jobs/5078871101) |
+| **Bybit** 🆕 | Database Reliability Engineer Intern | Hardware | Abu Dhabi, UAE, Hong Kong SAR, Kuala Lumpur, Malaysia | — | [Apply](https://job-boards.eu.greenhouse.io/bybit/jobs/5084234101) |
 | **DV Trading** | 2027 Quantitative Researcher Graduate (DV QES) | Quant | Hong Kong | New Grad 2027 | [Apply](https://job-boards.greenhouse.io/dvtrading/jobs/4736954005) |
 | **DV Trading** | 2027 Quantitative Research Intern (DV QES) | Quant | Hong Kong | 2027 | [Apply](https://job-boards.greenhouse.io/dvtrading/jobs/4733877005) |
 | **DV Trading** | 2027 Quantitative Trader Graduate (DV QES) | Quant | Hong Kong | New Grad 2027 | [Apply](https://job-boards.greenhouse.io/dvtrading/jobs/4691298005) |
@@ -49,13 +50,12 @@ Updated **daily** — postings are pulled automatically from company job boards,
 | **Schonfeld** | 2027 Quantitative C++ Developer Intern | Quant | Hong Kong, Hong Kong | 2027 | [Apply](https://job-boards.greenhouse.io/schonfeld/jobs/8238451) |
 | **Schonfeld** | 2027 Software Engineering Intern | SWE | Hong Kong, Hong Kong | 2027 | [Apply](https://job-boards.greenhouse.io/schonfeld/jobs/8346891) |
 | **Squarepoint Capital** | Graduate Trading Applications Specialist | Quant | London, Montreal, New York, Houston, Hong Kong | New Grad | [Apply](https://www.squarepoint-capital.com/open-opportunities?id=6100081&gh_jid=6100081) |
-| **Squarepoint Capital** | Intern Quant Researcher | Quant | London, Paris, New York, Singapore, Hong Kong | — | [Apply](https://www.squarepoint-capital.com/open-opportunities?id=243853&gh_jid=243853) |
 | **Squarepoint Capital** | Trading Infrastructure Specialist – Graduate Program | Quant | London, Montreal, Hong Kong, New York, Singapore | New Grad | [Apply](https://www.squarepoint-capital.com/open-opportunities?id=7757021&gh_jid=7757021) |
 | **Tower Research Capital** | Quantitative Researcher Intern, Bachelor's or Master's | Quant | Singapore, Hong Kong, Shanghai, Sydney | — | [Apply](https://www.tower-research.com/open-positions/?gh_jid=8168750) |
 | **Tower Research Capital** | Quantitative Researcher Intern, PhD or Postdoc | Quant | Singapore, Hong Kong, Shanghai, Sydney | — | [Apply](https://www.tower-research.com/open-positions/?gh_jid=8168634) |
 | **Tower Research Capital** | Software Engineer, C++ - Graduate Opportunity | SWE | Hong Kong, Singapore | New Grad | [Apply](https://www.tower-research.com/open-positions/?gh_jid=8245433) |
 
-### 🇸🇬 Singapore (57)
+### 🇸🇬 Singapore (56)
 
 | Company | Role | Track | Location | Season | Link |
 |---|---|---|---|---|---|
@@ -103,7 +103,6 @@ Updated **daily** — postings are pulled automatically from company job boards,
 | **Sierra** | Software Engineer Intern, Agent (Summer 2027) | SWE | Singapore | Summer 2027 | [Apply](https://jobs.ashbyhq.com/Sierra/eb8e8b58-394b-43f0-b9bd-4f1407d9aa17) |
 | **Squarepoint Capital** | Graduate Quant Developer | Quant | London, Montreal, Singapore | New Grad | [Apply](https://www.squarepoint-capital.com/open-opportunities?id=7918610&gh_jid=7918610) |
 | **Squarepoint Capital** | Graduate Software Developer | SWE | London, Montreal, Singapore, Warsaw | New Grad | [Apply](https://www.squarepoint-capital.com/open-opportunities?id=6040910&gh_jid=6040910) |
-| **Squarepoint Capital** | Intern Quant Researcher | Quant | London, Paris, New York, Singapore, Hong Kong | — | [Apply](https://www.squarepoint-capital.com/open-opportunities?id=243853&gh_jid=243853) |
 | **Squarepoint Capital** | Intern Software Developer - Singapore - 2027 | SWE | Singapore | 2027 | [Apply](https://www.squarepoint-capital.com/open-opportunities?id=6201998&gh_jid=6201998) |
 | **Squarepoint Capital** | Trading Infrastructure Specialist – Graduate Program | Quant | London, Montreal, Hong Kong, New York, Singapore | New Grad | [Apply](https://www.squarepoint-capital.com/open-opportunities?id=7757021&gh_jid=7757021) |
 | **Stripe** | Software Engineer, Intern | SWE | Singapore | — | [Apply](https://stripe.com/jobs/search?gh_jid=8130883) |
@@ -122,6 +121,7 @@ Updated **daily** — postings are pulled automatically from company job boards,
 | Company | Role | Track | Location | Season | Link |
 |---|---|---|---|---|---|
 | **NAVER** | [네이버웹툰] 캐릭터 AI 모델 기획 및 테스트 (체험형 인턴)<br>🔥 2026-12-22 | AI/ML | Seongnam (Pangyo), Korea | — | [Apply](https://recruit.navercorp.com/rcrt/view.do?annoId=30005802) |
+| **NAVER** 🆕 | [네이버랩스] Frontend Engineer (3D Graphics, 인턴십)<br>⏰ 2027-01-03 | SWE | Seongnam (Pangyo), Korea | — | [Apply](https://recruit.navercorp.com/rcrt/view.do?annoId=30005818) |
 | **Daangn (당근)** | Software Engineer, Backend (인턴) - 서비스 코어 (지도) | SWE | SEOUL | — | [Apply](https://about.daangn.com?gh_jid=8220771003) |
 | **Daangn (당근)** | Software Engineer, Machine Learning (인턴) - ML 인프라 | AI/ML | SEOUL | — | [Apply](https://about.daangn.com?gh_jid=8228207003) |
 | **Daangn (당근)** | Software Engineer, Frontend (인턴) - 중고차 | SWE | SEOUL | — | [Apply](https://about.daangn.com?gh_jid=6338693003) |
@@ -137,14 +137,13 @@ Updated **daily** — postings are pulled automatically from company job boards,
 | **KRAFTON** | [AI Research Div.] Data Project Manager (경력무관 / 인턴) | AI/ML | Seoul, Seoul, South Korea | — | [Apply](https://job-boards.greenhouse.io/krafton/jobs/8798984002) |
 | **Moloco** | Machine Learning Engineer Intern (3-month Internship) | AI/ML | Seoul, Korea | — | [Apply](https://job-boards.greenhouse.io/moloco/jobs/8044892003) |
 | **Moloco** | Software Engineer Intern (3 months) | SWE | Seoul, Korea | — | [Apply](https://job-boards.greenhouse.io/moloco/jobs/8007407003) |
-| **Moloco** | QA Engineer Intern (3-month Internship) | SWE | Seoul, Korea | — | [Apply](https://job-boards.greenhouse.io/moloco/jobs/8215108003) |
 | **NVIDIA** | PhD Researcher Intern, World Foundation Models | SWE | Korea, Seoul | — | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Korea-Seoul/PhD-Researcher-Intern--World-Foundation-Models_JR2028487) |
 | **Palantir** | Forward Deployed Software Engineer, Internship - Commercial | SWE | Seoul, South Korea | — | [Apply](https://jobs.lever.co/palantir/2ad0ab10-34c3-410d-883b-8052864a95cd) |
 | **Palantir** | Forward Deployed Software Engineer, New Grad - Commercial | SWE | Seoul, South Korea | New Grad | [Apply](https://jobs.lever.co/palantir/341d5cae-a473-4813-9a6c-0f67fcc1b253) |
 | **Sendbird** | AI Agent Engineer, Intern | AI/ML | Seoul, South Korea | — | [Apply](https://sendbird.com/careers?gh_jid=8276676002) |
 | **Sendbird** | Forward Deployed Product Manager, Intern | Product | Seoul, South Korea | — | [Apply](https://sendbird.com/careers?gh_jid=8276047002) |
 
-<details><summary>🔒 Closed postings (62)</summary>
+<details><summary>🔒 Closed postings (64)</summary>
 
 | Company | Role | Track | Location | Season | Link |
 |---|---|---|---|---|---|
@@ -203,10 +202,12 @@ Updated **daily** — postings are pulled automatically from company job boards,
 | **Micron** | Intern, Facilities AI Engineering | AI/ML | Fab 10N/X, Singapore | — | 🔒 Closed |
 | **Micron** | Intern - Firmware and Product Test Engineer | Hardware | MSB, Singapore | — | 🔒 Closed |
 | **Micron** | Intern - Data Scientist | Data | Fab 10A, Singapore | — | 🔒 Closed |
+| **Moloco** | QA Engineer Intern (3-month Internship) | SWE | Seoul, Korea | — | 🔒 Closed |
 | **Schonfeld** | 2027 AI Forward Deployed Engineer Intern | AI/ML | Hong Kong, Hong Kong | 2027 | 🔒 Closed |
 | **Schonfeld** | 2027 Emerging Markets and Delta One Quantitative Researcher/Strat Intern | Quant | Hong Kong, Hong Kong | 2027 | 🔒 Closed |
 | **Schonfeld** | 2027 Index Rebalancing Quantitative Research Intern | Quant | Hong Kong, Hong Kong | 2027 | 🔒 Closed |
 | **Schonfeld** | 2027 Quantitative Research Intern | Quant | Hong Kong, Hong Kong | 2027 | 🔒 Closed |
+| **Squarepoint Capital** | Intern Quant Researcher | Quant | London, Paris, New York, Singapore, Hong Kong | — | 🔒 Closed |
 | **Stripe** | Integration Reliability Engineer Intern, Technical Operations | Hardware | Singapore | — | 🔒 Closed |
 | **Stripe** | Software Engineer, New Grad | SWE | Singapore | New Grad | 🔒 Closed |
 | **Toss (토스)** | 플랫폼 엔지니어 (인턴십) (Platform Engineer) | SWE | Seoul | — | 🔒 Closed |

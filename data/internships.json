@@ -436,7 +436,7 @@
     ],
     "season": "—",
     "url": "https://www.squarepoint-capital.com/open-opportunities?id=243853&gh_jid=243853",
-    "status": "open",
+    "status": "closed",
     "source": "auto",
     "added": "2026-11-13"
   },
@@ -2416,7 +2416,7 @@
     ],
     "season": "—",
     "url": "https://job-boards.greenhouse.io/moloco/jobs/8215108003",
-    "status": "open",
+    "status": "closed",
     "source": "auto",
     "added": "2026-11-25"
   },
@@ -2789,5 +2789,40 @@
     "status": "open",
     "source": "auto",
     "added": "2026-12-16"
+  },
+  {
+    "company": "Bybit",
+    "role": "Database Reliability Engineer Intern",
+    "category": "Hardware",
+    "locations": [
+      "Abu Dhabi, UAE",
+      "Hong Kong SAR",
+      "Kuala Lumpur, Malaysia"
+    ],
+    "countries": [
+      "HK"
+    ],
+    "season": "—",
+    "url": "https://job-boards.eu.greenhouse.io/bybit/jobs/5084234101",
+    "status": "open",
+    "source": "auto",
+    "added": "2026-12-19"
+  },
+  {
+    "company": "NAVER",
+    "role": "[네이버랩스] Frontend Engineer (3D Graphics, 인턴십)",
+    "category": "SWE",
+    "locations": [
+      "Seongnam (Pangyo), Korea"
+    ],
+    "countries": [
+      "KR"
+    ],
+    "season": "—",
+    "url": "https://recruit.navercorp.com/rcrt/view.do?annoId=30005818",
+    "status": "open",
+    "source": "auto",
+    "deadline": "2027-01-03",
+    "added": "2026-12-19"
   }
 ]
