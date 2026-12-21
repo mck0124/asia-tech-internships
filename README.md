@@ -9,7 +9,7 @@ Updated **daily** — postings are pulled automatically from company job boards,
 **Legend:** 🆕 added in the last 7 days · ⏰ deadline (🔥 = within 7 days) · 🛂 visa info · 🗣 extra language required · 🧪 assessment type — badges appear only when the info is known. Season `—` = not stated in the posting.
 
 <!-- TABLE:START -->
-**111 open** · 175 total · last updated 2026-12-20
+**110 open** · 175 total · last updated 2026-12-21
 
 ### 🇭🇰 Hong Kong (39)
 
@@ -116,7 +116,7 @@ Updated **daily** — postings are pulled automatically from company job boards,
 | **Virtu Financial** | 2027 Internship - Quantitative Trading | Quant | Singapore | 2027 | [Apply](https://job-boards.greenhouse.io/virtu/jobs/5208637002) |
 | **Virtu Financial** | 2027 Internship – Software Engineer | SWE | Singapore | 2027 | [Apply](https://job-boards.greenhouse.io/virtu/jobs/5513756002) |
 
-### 🇰🇷 South Korea (22)
+### 🇰🇷 South Korea (21)
 
 | Company | Role | Track | Location | Season | Link |
 |---|---|---|---|---|---|
@@ -135,7 +135,6 @@ Updated **daily** — postings are pulled automatically from company job boards,
 | **KRAFTON** | [AI Research Div.] Foundation Model Evaluation Engineer - 독자 AI 파운데이션 모델 (2년 이상 / 인턴) | AI/ML | Seoul | — | [Apply](https://job-boards.greenhouse.io/krafton/jobs/8632414002) |
 | **KRAFTON** | [AI Research Div.] Research Scientist Intern - 독자 AI 파운데이션 모델 (2년 이상 / 인턴) | AI/ML | Seoul | — | [Apply](https://job-boards.greenhouse.io/krafton/jobs/8401231002) |
 | **KRAFTON** | [AI Research Div.] Data Project Manager (경력무관 / 인턴) | AI/ML | Seoul, Seoul, South Korea | — | [Apply](https://job-boards.greenhouse.io/krafton/jobs/8798984002) |
-| **Moloco** | Machine Learning Engineer Intern (3-month Internship) | AI/ML | Seoul, Korea | — | [Apply](https://job-boards.greenhouse.io/moloco/jobs/8044892003) |
 | **Moloco** | Software Engineer Intern (3 months) | SWE | Seoul, Korea | — | [Apply](https://job-boards.greenhouse.io/moloco/jobs/8007407003) |
 | **NVIDIA** | PhD Researcher Intern, World Foundation Models | SWE | Korea, Seoul | — | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Korea-Seoul/PhD-Researcher-Intern--World-Foundation-Models_JR2028487) |
 | **Palantir** | Forward Deployed Software Engineer, Internship - Commercial | SWE | Seoul, South Korea | — | [Apply](https://jobs.lever.co/palantir/2ad0ab10-34c3-410d-883b-8052864a95cd) |
@@ -143,7 +142,7 @@ Updated **daily** — postings are pulled automatically from company job boards,
 | **Sendbird** | AI Agent Engineer, Intern | AI/ML | Seoul, South Korea | — | [Apply](https://sendbird.com/careers?gh_jid=8276676002) |
 | **Sendbird** | Forward Deployed Product Manager, Intern | Product | Seoul, South Korea | — | [Apply](https://sendbird.com/careers?gh_jid=8276047002) |
 
-<details><summary>🔒 Closed postings (64)</summary>
+<details><summary>🔒 Closed postings (65)</summary>
 
 | Company | Role | Track | Location | Season | Link |
 |---|---|---|---|---|---|
@@ -202,6 +201,7 @@ Updated **daily** — postings are pulled automatically from company job boards,
 | **Micron** | Intern, Facilities AI Engineering | AI/ML | Fab 10N/X, Singapore | — | 🔒 Closed |
 | **Micron** | Intern - Firmware and Product Test Engineer | Hardware | MSB, Singapore | — | 🔒 Closed |
 | **Micron** | Intern - Data Scientist | Data | Fab 10A, Singapore | — | 🔒 Closed |
+| **Moloco** | Machine Learning Engineer Intern (3-month Internship) | AI/ML | Seoul, Korea | — | 🔒 Closed |
 | **Moloco** | QA Engineer Intern (3-month Internship) | SWE | Seoul, Korea | — | 🔒 Closed |
 | **Schonfeld** | 2027 AI Forward Deployed Engineer Intern | AI/ML | Hong Kong, Hong Kong | 2027 | 🔒 Closed |
 | **Schonfeld** | 2027 Emerging Markets and Delta One Quantitative Researcher/Strat Intern | Quant | Hong Kong, Hong Kong | 2027 | 🔒 Closed |
