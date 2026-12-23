@@ -144,7 +144,7 @@
     ],
     "season": "—",
     "url": "https://www.jumptrading.com/hr/job?gh_jid=8027923",
-    "status": "open",
+    "status": "closed",
     "source": "auto",
     "added": "2026-11-13"
   },
@@ -1740,7 +1740,7 @@
     ],
     "season": "—",
     "url": "https://www.amazon.jobs/en/jobs/10507775/data-center-infrastructure-engineering-intern-colocation-regional-engineering",
-    "status": "open",
+    "status": "closed",
     "source": "auto",
     "added": "2026-11-13"
   },
@@ -2737,7 +2737,7 @@
     ],
     "season": "—",
     "url": "https://recruit.navercorp.com/rcrt/view.do?annoId=30005802",
-    "status": "open",
+    "status": "closed",
     "source": "auto",
     "deadline": "2026-12-22",
     "added": "2026-12-09"
@@ -2824,5 +2824,22 @@
     "source": "auto",
     "deadline": "2027-01-03",
     "added": "2026-12-19"
+  },
+  {
+    "company": "Bybit",
+    "role": "Infrastructure Operations Intern",
+    "category": "SWE",
+    "locations": [
+      "Hong Kong SAR",
+      "Kuala Lumpur, Malaysia"
+    ],
+    "countries": [
+      "HK"
+    ],
+    "season": "—",
+    "url": "https://job-boards.eu.greenhouse.io/bybit/jobs/5084233101",
+    "status": "open",
+    "source": "auto",
+    "added": "2026-12-23"
   }
 ]

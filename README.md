@@ -9,7 +9,7 @@ Updated **daily** — postings are pulled automatically from company job boards,
 **Legend:** 🆕 added in the last 7 days · ⏰ deadline (🔥 = within 7 days) · 🛂 visa info · 🗣 extra language required · 🧪 assessment type — badges appear only when the info is known. Season `—` = not stated in the posting.
 
 <!-- TABLE:START -->
-**110 open** · 175 total · last updated 2026-12-22
+**108 open** · 176 total · last updated 2026-12-23
 
 ### 🇭🇰 Hong Kong (39)
 
@@ -17,8 +17,9 @@ Updated **daily** — postings are pulled automatically from company job boards,
 |---|---|---|---|---|---|
 | **Bybit** | Backend and AI Agent Development Intern / 后端及AI Agent 开发实习生 | AI/ML | Hong Kong SAR | — | [Apply](https://job-boards.eu.greenhouse.io/bybit/jobs/5057154101) |
 | **Bybit** | Test Development Engineer Intern / 测试实习生 | SWE | Hong Kong SAR | — | [Apply](https://job-boards.eu.greenhouse.io/bybit/jobs/5072032101) |
-| **Bybit** 🆕 | Test Development Engineer Intern - Trading Engine | Quant | Hong Kong SAR | — | [Apply](https://job-boards.eu.greenhouse.io/bybit/jobs/5078871101) |
+| **Bybit** | Test Development Engineer Intern - Trading Engine | Quant | Hong Kong SAR | — | [Apply](https://job-boards.eu.greenhouse.io/bybit/jobs/5078871101) |
 | **Bybit** 🆕 | Database Reliability Engineer Intern | Hardware | Abu Dhabi, UAE, Hong Kong SAR, Kuala Lumpur, Malaysia | — | [Apply](https://job-boards.eu.greenhouse.io/bybit/jobs/5084234101) |
+| **Bybit** 🆕 | Infrastructure Operations Intern | SWE | Hong Kong SAR, Kuala Lumpur, Malaysia | — | [Apply](https://job-boards.eu.greenhouse.io/bybit/jobs/5084233101) |
 | **DV Trading** | 2027 Quantitative Researcher Graduate (DV QES) | Quant | Hong Kong | New Grad 2027 | [Apply](https://job-boards.greenhouse.io/dvtrading/jobs/4736954005) |
 | **DV Trading** | 2027 Quantitative Research Intern (DV QES) | Quant | Hong Kong | 2027 | [Apply](https://job-boards.greenhouse.io/dvtrading/jobs/4733877005) |
 | **DV Trading** | 2027 Quantitative Trader Graduate (DV QES) | Quant | Hong Kong | New Grad 2027 | [Apply](https://job-boards.greenhouse.io/dvtrading/jobs/4691298005) |
@@ -43,7 +44,6 @@ Updated **daily** — postings are pulled automatically from company job boards,
 | **Jane Street** | Trading Desk Operations Engineer (Summer Internship) | Quant | Hong Kong | — | [Apply](https://www.janestreet.com/join-jane-street/position/8620505002/) |
 | **Jump Trading** | Campus AI/ML Researcher (Intern) | AI/ML | Hong Kong, Shanghai, Singapore | — | [Apply](https://www.jumptrading.com/hr/job?gh_jid=8027938) |
 | **Jump Trading** | Campus C++ Software Engineer (Intern) | SWE | Hong Kong, Shanghai | — | [Apply](https://www.jumptrading.com/hr/job?gh_jid=8027860) |
-| **Jump Trading** | Campus Python Software Engineer (Intern) | SWE | Hong Kong, Shanghai | — | [Apply](https://www.jumptrading.com/hr/job?gh_jid=8027923) |
 | **Point72** | 2027 MI Data Research & AI Intern - APAC | AI/ML | Hong Kong, Singapore, Japan | 2027 | [Apply](https://boards.greenhouse.io/point72/jobs/8899753002?gh_jid=8899753002) |
 | **Point72** | 2027 Trader Summer Intern (12-week program) | Quant | Hong Kong Japan | 2027 | [Apply](https://boards.greenhouse.io/point72/jobs/8932943002?gh_jid=8932943002) |
 | **Point72** | Quantitative Researcher - Intern | Quant | London, Paris, Hong Kong, Tokyo | — | [Apply](https://boards.greenhouse.io/point72/jobs/7297657002?gh_jid=7297657002) |
@@ -55,11 +55,10 @@ Updated **daily** — postings are pulled automatically from company job boards,
 | **Tower Research Capital** | Quantitative Researcher Intern, PhD or Postdoc | Quant | Singapore, Hong Kong, Shanghai, Sydney | — | [Apply](https://www.tower-research.com/open-positions/?gh_jid=8168634) |
 | **Tower Research Capital** | Software Engineer, C++ - Graduate Opportunity | SWE | Hong Kong, Singapore | New Grad | [Apply](https://www.tower-research.com/open-positions/?gh_jid=8245433) |
 
-### 🇸🇬 Singapore (56)
+### 🇸🇬 Singapore (55)
 
 | Company | Role | Track | Location | Season | Link |
 |---|---|---|---|---|---|
-| **Amazon** | Data Center Infrastructure Engineering Intern, Colocation Regional Engineering | Hardware | Singapore | — | [Apply](https://www.amazon.jobs/en/jobs/10507775/data-center-infrastructure-engineering-intern-colocation-regional-engineering) |
 | **Amazon** | Control Engineer Intern, AWS Data Center Controls Deployment & Services team | Hardware | Singapore | — | [Apply](https://www.amazon.jobs/en/jobs/10579407/control-engineer-intern-aws-data-center-controls-deployment-services-team) |
 | **Citi** | Technology- Application Development, Summer Analyst, Singapore 2027 | SWE | Singapore  Singapore | 2027 | [Apply](https://citi.wd5.myworkdayjobs.com/2/job/Singapore--Singapore/Technology--Application-Development--Summer-Analyst--Singapore-2027--_261005873) |
 | **Deutsche Bank** | Technology intern - YTP | SWE | Singapore, One Raffles Quay | — | [Apply](https://db.wd3.myworkdayjobs.com/DBWebsite/job/Singapore-One-Raffles-Quay/Technology-intern---YTP_R0453251) |
@@ -116,11 +115,10 @@ Updated **daily** — postings are pulled automatically from company job boards,
 | **Virtu Financial** | 2027 Internship - Quantitative Trading | Quant | Singapore | 2027 | [Apply](https://job-boards.greenhouse.io/virtu/jobs/5208637002) |
 | **Virtu Financial** | 2027 Internship – Software Engineer | SWE | Singapore | 2027 | [Apply](https://job-boards.greenhouse.io/virtu/jobs/5513756002) |
 
-### 🇰🇷 South Korea (21)
+### 🇰🇷 South Korea (20)
 
 | Company | Role | Track | Location | Season | Link |
 |---|---|---|---|---|---|
-| **NAVER** | [네이버웹툰] 캐릭터 AI 모델 기획 및 테스트 (체험형 인턴)<br>🔥 2026-12-22 | AI/ML | Seongnam (Pangyo), Korea | — | [Apply](https://recruit.navercorp.com/rcrt/view.do?annoId=30005802) |
 | **NAVER** 🆕 | [네이버랩스] Frontend Engineer (3D Graphics, 인턴십)<br>⏰ 2027-01-03 | SWE | Seongnam (Pangyo), Korea | — | [Apply](https://recruit.navercorp.com/rcrt/view.do?annoId=30005818) |
 | **Daangn (당근)** | Software Engineer, Backend (인턴) - 서비스 코어 (지도) | SWE | SEOUL | — | [Apply](https://about.daangn.com?gh_jid=8220771003) |
 | **Daangn (당근)** | Software Engineer, Machine Learning (인턴) - ML 인프라 | AI/ML | SEOUL | — | [Apply](https://about.daangn.com?gh_jid=8228207003) |
@@ -142,17 +140,19 @@ Updated **daily** — postings are pulled automatically from company job boards,
 | **Sendbird** | AI Agent Engineer, Intern | AI/ML | Seoul, South Korea | — | [Apply](https://sendbird.com/careers?gh_jid=8276676002) |
 | **Sendbird** | Forward Deployed Product Manager, Intern | Product | Seoul, South Korea | — | [Apply](https://sendbird.com/careers?gh_jid=8276047002) |
 
-<details><summary>🔒 Closed postings (65)</summary>
+<details><summary>🔒 Closed postings (68)</summary>
 
 | Company | Role | Track | Location | Season | Link |
 |---|---|---|---|---|---|
 | **NAVER** | [NAVER] 음성번역 품질 평가/멀티모달 번역 연구 (인턴)<br>⏰ 2026-11-13 | AI/ML | Seongnam (Pangyo), Korea | — | 🔒 Closed |
 | **NAVER** | [네이버웹툰] AI Engineer (체험형 인턴)<br>⏰ 2026-12-13 | AI/ML | Seongnam (Pangyo), Korea | — | 🔒 Closed |
+| **NAVER** | [네이버웹툰] 캐릭터 AI 모델 기획 및 테스트 (체험형 인턴)<br>⏰ 2026-12-22 | AI/ML | Seongnam (Pangyo), Korea | — | 🔒 Closed |
 | **AIA** | AI Engineering Intern | AI/ML | Singapore, SG-AIA Singapore | — | 🔒 Closed |
 | **AIA** | Advanced Operations Solutions (Systems), Intern | SWE | Singapore, SG-AIA Singapore | — | 🔒 Closed |
 | **AIA** | Security Awareness Intern | SWE | Singapore, SG-AIA Singapore | — | 🔒 Closed |
 | **Airwallex** | Software Engineer Intern (Jan to Jun 2027) | SWE | SG - Singapore | Jan to Jun 2027 | 🔒 Closed |
 | **Airwallex** | Software Engineer Intern (Summer 2027) | SWE | SG - Singapore | Summer 2027 | 🔒 Closed |
+| **Amazon** | Data Center Infrastructure Engineering Intern, Colocation Regional Engineering | Hardware | Singapore | — | 🔒 Closed |
 | **Amazon** | Software Developer Intern, Field Innovation, Security Search and Observability (SSO) | SWE | Singapore | — | 🔒 Closed |
 | **AppLovin** | Machine Learning Engineering Intern (2027 Summer Internship) | AI/ML | Singapore | Summer 2027 | 🔒 Closed |
 | **AppLovin** | Product Management Intern (2027 Summer Internship) | Product | Singapore | Summer 2027 | 🔒 Closed |
@@ -182,6 +182,7 @@ Updated **daily** — postings are pulled automatically from company job boards,
 | **IMC Trading** | Software Engineer Intern 2027 | SWE | Hong Kong, Hong Kong | 2027 | 🔒 Closed |
 | **Jump Trading** | Campus C++ Software Engineer (Intern) | SWE | Singapore | — | 🔒 Closed |
 | **Jump Trading** | Campus Python Software Engineer (Intern) | SWE | Singapore | — | 🔒 Closed |
+| **Jump Trading** | Campus Python Software Engineer (Intern) | SWE | Hong Kong, Shanghai | — | 🔒 Closed |
 | **Jump Trading** | Campus Quantitative Researcher (Intern) | Quant | Singapore | — | 🔒 Closed |
 | **Jump Trading** | Campus Quantitative Researcher (Intern) | Quant | Hong Kong, Shanghai | — | 🔒 Closed |
 | **Jump Trading** | Campus Quantitative Researcher (Off-Cycle - Winter/Spring 2027 Intern) | Quant | Hong Kong, Shanghai | Winter 2027 | 🔒 Closed |
