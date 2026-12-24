@@ -9,7 +9,7 @@ Updated **daily** — postings are pulled automatically from company job boards,
 **Legend:** 🆕 added in the last 7 days · ⏰ deadline (🔥 = within 7 days) · 🛂 visa info · 🗣 extra language required · 🧪 assessment type — badges appear only when the info is known. Season `—` = not stated in the posting.
 
 <!-- TABLE:START -->
-**108 open** · 176 total · last updated 2026-12-23
+**107 open** · 176 total · last updated 2026-12-24
 
 ### 🇭🇰 Hong Kong (39)
 
@@ -115,7 +115,7 @@ Updated **daily** — postings are pulled automatically from company job boards,
 | **Virtu Financial** | 2027 Internship - Quantitative Trading | Quant | Singapore | 2027 | [Apply](https://job-boards.greenhouse.io/virtu/jobs/5208637002) |
 | **Virtu Financial** | 2027 Internship – Software Engineer | SWE | Singapore | 2027 | [Apply](https://job-boards.greenhouse.io/virtu/jobs/5513756002) |
 
-### 🇰🇷 South Korea (20)
+### 🇰🇷 South Korea (19)
 
 | Company | Role | Track | Location | Season | Link |
 |---|---|---|---|---|---|
@@ -123,7 +123,7 @@ Updated **daily** — postings are pulled automatically from company job boards,
 | **Daangn (당근)** | Software Engineer, Backend (인턴) - 서비스 코어 (지도) | SWE | SEOUL | — | [Apply](https://about.daangn.com?gh_jid=8220771003) |
 | **Daangn (당근)** | Software Engineer, Machine Learning (인턴) - ML 인프라 | AI/ML | SEOUL | — | [Apply](https://about.daangn.com?gh_jid=8228207003) |
 | **Daangn (당근)** | Software Engineer, Frontend (인턴) - 중고차 | SWE | SEOUL | — | [Apply](https://about.daangn.com?gh_jid=6338693003) |
-| **Daangn (당근)** 🆕 | [2027 당근 ML] Software Engineer, Machine Learning (석사, 신입) | AI/ML | SEOUL | New Grad 2027 | [Apply](https://about.daangn.com?gh_jid=8235601003) |
+| **Daangn (당근)** | [2027 당근 ML] Software Engineer, Machine Learning (석사, 신입) | AI/ML | SEOUL | New Grad 2027 | [Apply](https://about.daangn.com?gh_jid=8235601003) |
 | **FuriosaAI** | Algorithm - AI Research Engineer Intern | AI/ML | Seoul, South Korea | — | [Apply](https://furiosa.ai/careers?gh_jid=4005768201) |
 | **Kakao (카카오)** | 생성형 모델 Research Engineer (Post-training) (신입/경력) | AI/ML | 판교 | New Grad | [Apply](https://careers.kakao.com/jobs/P-14581) |
 | **Kakao (카카오)** | LLM Research Engineer (Post-training) (신입/경력) | AI/ML | 판교 | New Grad | [Apply](https://careers.kakao.com/jobs/P-14558) |
@@ -137,10 +137,9 @@ Updated **daily** — postings are pulled automatically from company job boards,
 | **NVIDIA** | PhD Researcher Intern, World Foundation Models | SWE | Korea, Seoul | — | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Korea-Seoul/PhD-Researcher-Intern--World-Foundation-Models_JR2028487) |
 | **Palantir** | Forward Deployed Software Engineer, Internship - Commercial | SWE | Seoul, South Korea | — | [Apply](https://jobs.lever.co/palantir/2ad0ab10-34c3-410d-883b-8052864a95cd) |
 | **Palantir** | Forward Deployed Software Engineer, New Grad - Commercial | SWE | Seoul, South Korea | New Grad | [Apply](https://jobs.lever.co/palantir/341d5cae-a473-4813-9a6c-0f67fcc1b253) |
-| **Sendbird** | AI Agent Engineer, Intern | AI/ML | Seoul, South Korea | — | [Apply](https://sendbird.com/careers?gh_jid=8276676002) |
 | **Sendbird** | Forward Deployed Product Manager, Intern | Product | Seoul, South Korea | — | [Apply](https://sendbird.com/careers?gh_jid=8276047002) |
 
-<details><summary>🔒 Closed postings (68)</summary>
+<details><summary>🔒 Closed postings (69)</summary>
 
 | Company | Role | Track | Location | Season | Link |
 |---|---|---|---|---|---|
@@ -208,6 +207,7 @@ Updated **daily** — postings are pulled automatically from company job boards,
 | **Schonfeld** | 2027 Emerging Markets and Delta One Quantitative Researcher/Strat Intern | Quant | Hong Kong, Hong Kong | 2027 | 🔒 Closed |
 | **Schonfeld** | 2027 Index Rebalancing Quantitative Research Intern | Quant | Hong Kong, Hong Kong | 2027 | 🔒 Closed |
 | **Schonfeld** | 2027 Quantitative Research Intern | Quant | Hong Kong, Hong Kong | 2027 | 🔒 Closed |
+| **Sendbird** | AI Agent Engineer, Intern | AI/ML | Seoul, South Korea | — | 🔒 Closed |
 | **Squarepoint Capital** | Intern Quant Researcher | Quant | London, Paris, New York, Singapore, Hong Kong | — | 🔒 Closed |
 | **Stripe** | Integration Reliability Engineer Intern, Technical Operations | Hardware | Singapore | — | 🔒 Closed |
 | **Stripe** | Software Engineer, New Grad | SWE | Singapore | New Grad | 🔒 Closed |
