@@ -2841,5 +2841,54 @@
     "status": "open",
     "source": "auto",
     "added": "2026-12-23"
+  },
+  {
+    "company": "Point72",
+    "role": "Quantitative Researcher Intern",
+    "category": "Quant",
+    "locations": [
+      "Singapore"
+    ],
+    "countries": [
+      "SG"
+    ],
+    "season": "—",
+    "url": "https://boards.greenhouse.io/point72/jobs/8999287002?gh_jid=8999287002",
+    "status": "open",
+    "source": "auto",
+    "added": "2026-12-25"
+  },
+  {
+    "company": "Point72",
+    "role": "Quantitative Researcher Intern",
+    "category": "Quant",
+    "locations": [
+      "London, Paris, Hong Kong"
+    ],
+    "countries": [
+      "HK"
+    ],
+    "season": "—",
+    "url": "https://boards.greenhouse.io/point72/jobs/8999284002?gh_jid=8999284002",
+    "status": "open",
+    "source": "auto",
+    "added": "2026-12-25"
+  },
+  {
+    "company": "NAVER",
+    "role": "[NAVER] HCI Research Scientist (인턴)",
+    "category": "AI/ML",
+    "locations": [
+      "Seongnam (Pangyo), Korea"
+    ],
+    "countries": [
+      "KR"
+    ],
+    "season": "—",
+    "url": "https://recruit.navercorp.com/rcrt/view.do?annoId=30005886",
+    "status": "open",
+    "source": "auto",
+    "deadline": "2027-01-12",
+    "added": "2026-12-25"
   }
 ]

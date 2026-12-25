@@ -9,9 +9,9 @@ Updated **daily** — postings are pulled automatically from company job boards,
 **Legend:** 🆕 added in the last 7 days · ⏰ deadline (🔥 = within 7 days) · 🛂 visa info · 🗣 extra language required · 🧪 assessment type — badges appear only when the info is known. Season `—` = not stated in the posting.
 
 <!-- TABLE:START -->
-**107 open** · 176 total · last updated 2026-12-24
+**110 open** · 179 total · last updated 2026-12-25
 
-### 🇭🇰 Hong Kong (39)
+### 🇭🇰 Hong Kong (40)
 
 | Company | Role | Track | Location | Season | Link |
 |---|---|---|---|---|---|
@@ -47,6 +47,7 @@ Updated **daily** — postings are pulled automatically from company job boards,
 | **Point72** | 2027 MI Data Research & AI Intern - APAC | AI/ML | Hong Kong, Singapore, Japan | 2027 | [Apply](https://boards.greenhouse.io/point72/jobs/8899753002?gh_jid=8899753002) |
 | **Point72** | 2027 Trader Summer Intern (12-week program) | Quant | Hong Kong Japan | 2027 | [Apply](https://boards.greenhouse.io/point72/jobs/8932943002?gh_jid=8932943002) |
 | **Point72** | Quantitative Researcher - Intern | Quant | London, Paris, Hong Kong, Tokyo | — | [Apply](https://boards.greenhouse.io/point72/jobs/7297657002?gh_jid=7297657002) |
+| **Point72** 🆕 | Quantitative Researcher Intern | Quant | London, Paris, Hong Kong | — | [Apply](https://boards.greenhouse.io/point72/jobs/8999284002?gh_jid=8999284002) |
 | **Schonfeld** | 2027 Quantitative C++ Developer Intern | Quant | Hong Kong, Hong Kong | 2027 | [Apply](https://job-boards.greenhouse.io/schonfeld/jobs/8238451) |
 | **Schonfeld** | 2027 Software Engineering Intern | SWE | Hong Kong, Hong Kong | 2027 | [Apply](https://job-boards.greenhouse.io/schonfeld/jobs/8346891) |
 | **Squarepoint Capital** | Graduate Trading Applications Specialist | Quant | London, Montreal, New York, Houston, Hong Kong | New Grad | [Apply](https://www.squarepoint-capital.com/open-opportunities?id=6100081&gh_jid=6100081) |
@@ -55,7 +56,7 @@ Updated **daily** — postings are pulled automatically from company job boards,
 | **Tower Research Capital** | Quantitative Researcher Intern, PhD or Postdoc | Quant | Singapore, Hong Kong, Shanghai, Sydney | — | [Apply](https://www.tower-research.com/open-positions/?gh_jid=8168634) |
 | **Tower Research Capital** | Software Engineer, C++ - Graduate Opportunity | SWE | Hong Kong, Singapore | New Grad | [Apply](https://www.tower-research.com/open-positions/?gh_jid=8245433) |
 
-### 🇸🇬 Singapore (55)
+### 🇸🇬 Singapore (56)
 
 | Company | Role | Track | Location | Season | Link |
 |---|---|---|---|---|---|
@@ -95,6 +96,7 @@ Updated **daily** — postings are pulled automatically from company job boards,
 | **PayPal** | Software Engineer Intern - Backend | SWE | Central Singapore, Singapore | — | [Apply](https://paypal.wd1.myworkdayjobs.com/jobs/job/Central-Singapore-Singapore/Software-Engineer-Intern---Backend_R0138931) |
 | **PayPal** | Full Stack Software Engineer Intern | SWE | Central Singapore, Singapore | — | [Apply](https://paypal.wd1.myworkdayjobs.com/jobs/job/Central-Singapore-Singapore/Full-Stack-Software-Engineer-Intern_R0138930) |
 | **Point72** | 2027 MI Data Research & AI Intern - APAC | AI/ML | Hong Kong, Singapore, Japan | 2027 | [Apply](https://boards.greenhouse.io/point72/jobs/8899753002?gh_jid=8899753002) |
+| **Point72** 🆕 | Quantitative Researcher Intern | Quant | Singapore | — | [Apply](https://boards.greenhouse.io/point72/jobs/8999287002?gh_jid=8999287002) |
 | **Salesforce** | Summer 2027 Intern - AI Research | AI/ML | Singapore - Singapore | Summer 2027 | [Apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Singapore---Singapore/XMLNAME-2025-PhD-Intern---AI-Research--Singapore_JR267880-2) |
 | **Schonfeld** | 2027 Enterprise Data Intern | Data | Singapore, Central, Singapore | 2027 | [Apply](https://job-boards.greenhouse.io/schonfeld/jobs/8356741) |
 | **Schonfeld** | 2027 Software Engineering Intern | SWE | Singapore, Central, Singapore | 2027 | [Apply](https://job-boards.greenhouse.io/schonfeld/jobs/8356747) |
@@ -115,11 +117,12 @@ Updated **daily** — postings are pulled automatically from company job boards,
 | **Virtu Financial** | 2027 Internship - Quantitative Trading | Quant | Singapore | 2027 | [Apply](https://job-boards.greenhouse.io/virtu/jobs/5208637002) |
 | **Virtu Financial** | 2027 Internship – Software Engineer | SWE | Singapore | 2027 | [Apply](https://job-boards.greenhouse.io/virtu/jobs/5513756002) |
 
-### 🇰🇷 South Korea (19)
+### 🇰🇷 South Korea (20)
 
 | Company | Role | Track | Location | Season | Link |
 |---|---|---|---|---|---|
 | **NAVER** 🆕 | [네이버랩스] Frontend Engineer (3D Graphics, 인턴십)<br>⏰ 2027-01-03 | SWE | Seongnam (Pangyo), Korea | — | [Apply](https://recruit.navercorp.com/rcrt/view.do?annoId=30005818) |
+| **NAVER** 🆕 | [NAVER] HCI Research Scientist (인턴)<br>⏰ 2027-01-12 | AI/ML | Seongnam (Pangyo), Korea | — | [Apply](https://recruit.navercorp.com/rcrt/view.do?annoId=30005886) |
 | **Daangn (당근)** | Software Engineer, Backend (인턴) - 서비스 코어 (지도) | SWE | SEOUL | — | [Apply](https://about.daangn.com?gh_jid=8220771003) |
 | **Daangn (당근)** | Software Engineer, Machine Learning (인턴) - ML 인프라 | AI/ML | SEOUL | — | [Apply](https://about.daangn.com?gh_jid=8228207003) |
 | **Daangn (당근)** | Software Engineer, Frontend (인턴) - 중고차 | SWE | SEOUL | — | [Apply](https://about.daangn.com?gh_jid=6338693003) |
