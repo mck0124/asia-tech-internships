@@ -2890,5 +2890,22 @@
     "source": "auto",
     "deadline": "2027-01-12",
     "added": "2026-12-25"
+  },
+  {
+    "company": "Bybit",
+    "role": "Backend Engineering Intern - Golang/Java",
+    "category": "SWE",
+    "locations": [
+      "Hong Kong SAR",
+      "Kuala Lumpur, Malaysia"
+    ],
+    "countries": [
+      "HK"
+    ],
+    "season": "—",
+    "url": "https://job-boards.eu.greenhouse.io/bybit/jobs/5088792101",
+    "status": "open",
+    "source": "auto",
+    "added": "2026-12-26"
   }
 ]

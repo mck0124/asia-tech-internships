@@ -9,9 +9,9 @@ Updated **daily** — postings are pulled automatically from company job boards,
 **Legend:** 🆕 added in the last 7 days · ⏰ deadline (🔥 = within 7 days) · 🛂 visa info · 🗣 extra language required · 🧪 assessment type — badges appear only when the info is known. Season `—` = not stated in the posting.
 
 <!-- TABLE:START -->
-**110 open** · 179 total · last updated 2026-12-25
+**111 open** · 180 total · last updated 2026-12-26
 
-### 🇭🇰 Hong Kong (40)
+### 🇭🇰 Hong Kong (41)
 
 | Company | Role | Track | Location | Season | Link |
 |---|---|---|---|---|---|
@@ -20,6 +20,7 @@ Updated **daily** — postings are pulled automatically from company job boards,
 | **Bybit** | Test Development Engineer Intern - Trading Engine | Quant | Hong Kong SAR | — | [Apply](https://job-boards.eu.greenhouse.io/bybit/jobs/5078871101) |
 | **Bybit** 🆕 | Database Reliability Engineer Intern | Hardware | Abu Dhabi, UAE, Hong Kong SAR, Kuala Lumpur, Malaysia | — | [Apply](https://job-boards.eu.greenhouse.io/bybit/jobs/5084234101) |
 | **Bybit** 🆕 | Infrastructure Operations Intern | SWE | Hong Kong SAR, Kuala Lumpur, Malaysia | — | [Apply](https://job-boards.eu.greenhouse.io/bybit/jobs/5084233101) |
+| **Bybit** 🆕 | Backend Engineering Intern - Golang/Java | SWE | Hong Kong SAR, Kuala Lumpur, Malaysia | — | [Apply](https://job-boards.eu.greenhouse.io/bybit/jobs/5088792101) |
 | **DV Trading** | 2027 Quantitative Researcher Graduate (DV QES) | Quant | Hong Kong | New Grad 2027 | [Apply](https://job-boards.greenhouse.io/dvtrading/jobs/4736954005) |
 | **DV Trading** | 2027 Quantitative Research Intern (DV QES) | Quant | Hong Kong | 2027 | [Apply](https://job-boards.greenhouse.io/dvtrading/jobs/4733877005) |
 | **DV Trading** | 2027 Quantitative Trader Graduate (DV QES) | Quant | Hong Kong | New Grad 2027 | [Apply](https://job-boards.greenhouse.io/dvtrading/jobs/4691298005) |
