@@ -9,7 +9,7 @@ Updated **daily** — postings are pulled automatically from company job boards,
 **Legend:** 🆕 added in the last 7 days · ⏰ deadline (🔥 = within 7 days) · 🛂 visa info · 🗣 extra language required · 🧪 assessment type — badges appear only when the info is known. Season `—` = not stated in the posting.
 
 <!-- TABLE:START -->
-**111 open** · 180 total · last updated 2026-12-26
+**111 open** · 180 total · last updated 2026-12-27
 
 ### 🇭🇰 Hong Kong (41)
 
@@ -18,7 +18,7 @@ Updated **daily** — postings are pulled automatically from company job boards,
 | **Bybit** | Backend and AI Agent Development Intern / 后端及AI Agent 开发实习生 | AI/ML | Hong Kong SAR | — | [Apply](https://job-boards.eu.greenhouse.io/bybit/jobs/5057154101) |
 | **Bybit** | Test Development Engineer Intern / 测试实习生 | SWE | Hong Kong SAR | — | [Apply](https://job-boards.eu.greenhouse.io/bybit/jobs/5072032101) |
 | **Bybit** | Test Development Engineer Intern - Trading Engine | Quant | Hong Kong SAR | — | [Apply](https://job-boards.eu.greenhouse.io/bybit/jobs/5078871101) |
-| **Bybit** 🆕 | Database Reliability Engineer Intern | Hardware | Abu Dhabi, UAE, Hong Kong SAR, Kuala Lumpur, Malaysia | — | [Apply](https://job-boards.eu.greenhouse.io/bybit/jobs/5084234101) |
+| **Bybit** | Database Reliability Engineer Intern | Hardware | Abu Dhabi, UAE, Hong Kong SAR, Kuala Lumpur, Malaysia | — | [Apply](https://job-boards.eu.greenhouse.io/bybit/jobs/5084234101) |
 | **Bybit** 🆕 | Infrastructure Operations Intern | SWE | Hong Kong SAR, Kuala Lumpur, Malaysia | — | [Apply](https://job-boards.eu.greenhouse.io/bybit/jobs/5084233101) |
 | **Bybit** 🆕 | Backend Engineering Intern - Golang/Java | SWE | Hong Kong SAR, Kuala Lumpur, Malaysia | — | [Apply](https://job-boards.eu.greenhouse.io/bybit/jobs/5088792101) |
 | **DV Trading** | 2027 Quantitative Researcher Graduate (DV QES) | Quant | Hong Kong | New Grad 2027 | [Apply](https://job-boards.greenhouse.io/dvtrading/jobs/4736954005) |
@@ -122,7 +122,7 @@ Updated **daily** — postings are pulled automatically from company job boards,
 
 | Company | Role | Track | Location | Season | Link |
 |---|---|---|---|---|---|
-| **NAVER** 🆕 | [네이버랩스] Frontend Engineer (3D Graphics, 인턴십)<br>⏰ 2027-01-03 | SWE | Seongnam (Pangyo), Korea | — | [Apply](https://recruit.navercorp.com/rcrt/view.do?annoId=30005818) |
+| **NAVER** | [네이버랩스] Frontend Engineer (3D Graphics, 인턴십)<br>🔥 2027-01-03 | SWE | Seongnam (Pangyo), Korea | — | [Apply](https://recruit.navercorp.com/rcrt/view.do?annoId=30005818) |
 | **NAVER** 🆕 | [NAVER] HCI Research Scientist (인턴)<br>⏰ 2027-01-12 | AI/ML | Seongnam (Pangyo), Korea | — | [Apply](https://recruit.navercorp.com/rcrt/view.do?annoId=30005886) |
 | **Daangn (당근)** | Software Engineer, Backend (인턴) - 서비스 코어 (지도) | SWE | SEOUL | — | [Apply](https://about.daangn.com?gh_jid=8220771003) |
 | **Daangn (당근)** | Software Engineer, Machine Learning (인턴) - ML 인프라 | AI/ML | SEOUL | — | [Apply](https://about.daangn.com?gh_jid=8228207003) |
