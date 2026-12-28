@@ -9,7 +9,7 @@ Updated **daily** — postings are pulled automatically from company job boards,
 **Legend:** 🆕 added in the last 7 days · ⏰ deadline (🔥 = within 7 days) · 🛂 visa info · 🗣 extra language required · 🧪 assessment type — badges appear only when the info is known. Season `—` = not stated in the posting.
 
 <!-- TABLE:START -->
-**111 open** · 180 total · last updated 2026-12-27
+**108 open** · 180 total · last updated 2026-12-28
 
 ### 🇭🇰 Hong Kong (41)
 
@@ -118,15 +118,12 @@ Updated **daily** — postings are pulled automatically from company job boards,
 | **Virtu Financial** | 2027 Internship - Quantitative Trading | Quant | Singapore | 2027 | [Apply](https://job-boards.greenhouse.io/virtu/jobs/5208637002) |
 | **Virtu Financial** | 2027 Internship – Software Engineer | SWE | Singapore | 2027 | [Apply](https://job-boards.greenhouse.io/virtu/jobs/5513756002) |
 
-### 🇰🇷 South Korea (20)
+### 🇰🇷 South Korea (17)
 
 | Company | Role | Track | Location | Season | Link |
 |---|---|---|---|---|---|
 | **NAVER** | [네이버랩스] Frontend Engineer (3D Graphics, 인턴십)<br>🔥 2027-01-03 | SWE | Seongnam (Pangyo), Korea | — | [Apply](https://recruit.navercorp.com/rcrt/view.do?annoId=30005818) |
 | **NAVER** 🆕 | [NAVER] HCI Research Scientist (인턴)<br>⏰ 2027-01-12 | AI/ML | Seongnam (Pangyo), Korea | — | [Apply](https://recruit.navercorp.com/rcrt/view.do?annoId=30005886) |
-| **Daangn (당근)** | Software Engineer, Backend (인턴) - 서비스 코어 (지도) | SWE | SEOUL | — | [Apply](https://about.daangn.com?gh_jid=8220771003) |
-| **Daangn (당근)** | Software Engineer, Machine Learning (인턴) - ML 인프라 | AI/ML | SEOUL | — | [Apply](https://about.daangn.com?gh_jid=8228207003) |
-| **Daangn (당근)** | Software Engineer, Frontend (인턴) - 중고차 | SWE | SEOUL | — | [Apply](https://about.daangn.com?gh_jid=6338693003) |
 | **Daangn (당근)** | [2027 당근 ML] Software Engineer, Machine Learning (석사, 신입) | AI/ML | SEOUL | New Grad 2027 | [Apply](https://about.daangn.com?gh_jid=8235601003) |
 | **FuriosaAI** | Algorithm - AI Research Engineer Intern | AI/ML | Seoul, South Korea | — | [Apply](https://furiosa.ai/careers?gh_jid=4005768201) |
 | **Kakao (카카오)** | 생성형 모델 Research Engineer (Post-training) (신입/경력) | AI/ML | 판교 | New Grad | [Apply](https://careers.kakao.com/jobs/P-14581) |
@@ -143,7 +140,7 @@ Updated **daily** — postings are pulled automatically from company job boards,
 | **Palantir** | Forward Deployed Software Engineer, New Grad - Commercial | SWE | Seoul, South Korea | New Grad | [Apply](https://jobs.lever.co/palantir/341d5cae-a473-4813-9a6c-0f67fcc1b253) |
 | **Sendbird** | Forward Deployed Product Manager, Intern | Product | Seoul, South Korea | — | [Apply](https://sendbird.com/careers?gh_jid=8276047002) |
 
-<details><summary>🔒 Closed postings (69)</summary>
+<details><summary>🔒 Closed postings (72)</summary>
 
 | Company | Role | Track | Location | Season | Link |
 |---|---|---|---|---|---|
@@ -172,6 +169,9 @@ Updated **daily** — postings are pulled automatically from company job boards,
 | **Daangn (당근)** | Software Engineer, Android (인턴) | SWE | SEOUL | — | 🔒 Closed |
 | **Daangn (당근)** | Software Engineer, Backend(인턴) - 숏폼 | SWE | SEOUL | — | 🔒 Closed |
 | **Daangn (당근)** | Software Engineer, Backend (인턴) - 서비스 운영 (운영개발) | SWE | SEOUL | — | 🔒 Closed |
+| **Daangn (당근)** | Software Engineer, Backend (인턴) - 서비스 코어 (지도) | SWE | SEOUL | — | 🔒 Closed |
+| **Daangn (당근)** | Software Engineer, Machine Learning (인턴) - ML 인프라 | AI/ML | SEOUL | — | 🔒 Closed |
+| **Daangn (당근)** | Software Engineer, Frontend (인턴) - 중고차 | SWE | SEOUL | — | 🔒 Closed |
 | **DRW** | Quantitative Research Intern | Quant | Singapore | — | 🔒 Closed |
 | **ExodusPoint** | Quantitative Internship – Hong Kong | Quant | Hong Kong | — | 🔒 Closed |
 | **FuriosaAI** | [신입/경력] Hardware Engineer (석사/박사) | Hardware | Seoul, South Korea | New Grad | 🔒 Closed |
