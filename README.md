@@ -9,7 +9,7 @@ Updated **daily** — postings are pulled automatically from company job boards,
 **Legend:** 🆕 added in the last 7 days · ⏰ deadline (🔥 = within 7 days) · 🛂 visa info · 🗣 extra language required · 🧪 assessment type — badges appear only when the info is known. Season `—` = not stated in the posting.
 
 <!-- TABLE:START -->
-**108 open** · 180 total · last updated 2026-12-28
+**106 open** · 181 total · last updated 2026-12-29
 
 ### 🇭🇰 Hong Kong (41)
 
@@ -118,12 +118,13 @@ Updated **daily** — postings are pulled automatically from company job boards,
 | **Virtu Financial** | 2027 Internship - Quantitative Trading | Quant | Singapore | 2027 | [Apply](https://job-boards.greenhouse.io/virtu/jobs/5208637002) |
 | **Virtu Financial** | 2027 Internship – Software Engineer | SWE | Singapore | 2027 | [Apply](https://job-boards.greenhouse.io/virtu/jobs/5513756002) |
 
-### 🇰🇷 South Korea (17)
+### 🇰🇷 South Korea (15)
 
 | Company | Role | Track | Location | Season | Link |
 |---|---|---|---|---|---|
 | **NAVER** | [네이버랩스] Frontend Engineer (3D Graphics, 인턴십)<br>🔥 2027-01-03 | SWE | Seongnam (Pangyo), Korea | — | [Apply](https://recruit.navercorp.com/rcrt/view.do?annoId=30005818) |
 | **NAVER** 🆕 | [NAVER] HCI Research Scientist (인턴)<br>⏰ 2027-01-12 | AI/ML | Seongnam (Pangyo), Korea | — | [Apply](https://recruit.navercorp.com/rcrt/view.do?annoId=30005886) |
+| **NAVER** 🆕 | [네이버랩스] 극한 환경을 위한 로봇 구동팩/냉각 시스템 개발 (인턴십)<br>⏰ 2027-01-17 | SWE | Seongnam (Pangyo), Korea | — | [Apply](https://recruit.navercorp.com/rcrt/view.do?annoId=30005888) |
 | **Daangn (당근)** | [2027 당근 ML] Software Engineer, Machine Learning (석사, 신입) | AI/ML | SEOUL | New Grad 2027 | [Apply](https://about.daangn.com?gh_jid=8235601003) |
 | **FuriosaAI** | Algorithm - AI Research Engineer Intern | AI/ML | Seoul, South Korea | — | [Apply](https://furiosa.ai/careers?gh_jid=4005768201) |
 | **Kakao (카카오)** | 생성형 모델 Research Engineer (Post-training) (신입/경력) | AI/ML | 판교 | New Grad | [Apply](https://careers.kakao.com/jobs/P-14581) |
@@ -131,16 +132,13 @@ Updated **daily** — postings are pulled automatically from company job boards,
 | **Kakao (카카오)** | LLM Research Engineer (Pre-training) (신입/경력) | AI/ML | 판교 | New Grad | [Apply](https://careers.kakao.com/jobs/P-14559) |
 | **Kakao (카카오)** | Foundation Model Research Engineer_인턴 | SWE | 판교 | — | [Apply](https://careers.kakao.com/jobs/P-14593) |
 | **Kakao (카카오)** | Multimodal LLM Application Research Engineer_인턴 | AI/ML | 판교 | — | [Apply](https://careers.kakao.com/jobs/P-14595) |
-| **KRAFTON** | [AI Research Div.] Foundation Model Evaluation Engineer - 독자 AI 파운데이션 모델 (2년 이상 / 인턴) | AI/ML | Seoul | — | [Apply](https://job-boards.greenhouse.io/krafton/jobs/8632414002) |
-| **KRAFTON** | [AI Research Div.] Research Scientist Intern - 독자 AI 파운데이션 모델 (2년 이상 / 인턴) | AI/ML | Seoul | — | [Apply](https://job-boards.greenhouse.io/krafton/jobs/8401231002) |
-| **KRAFTON** | [AI Research Div.] Data Project Manager (경력무관 / 인턴) | AI/ML | Seoul, Seoul, South Korea | — | [Apply](https://job-boards.greenhouse.io/krafton/jobs/8798984002) |
 | **Moloco** | Software Engineer Intern (3 months) | SWE | Seoul, Korea | — | [Apply](https://job-boards.greenhouse.io/moloco/jobs/8007407003) |
 | **NVIDIA** | PhD Researcher Intern, World Foundation Models | SWE | Korea, Seoul | — | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Korea-Seoul/PhD-Researcher-Intern--World-Foundation-Models_JR2028487) |
 | **Palantir** | Forward Deployed Software Engineer, Internship - Commercial | SWE | Seoul, South Korea | — | [Apply](https://jobs.lever.co/palantir/2ad0ab10-34c3-410d-883b-8052864a95cd) |
 | **Palantir** | Forward Deployed Software Engineer, New Grad - Commercial | SWE | Seoul, South Korea | New Grad | [Apply](https://jobs.lever.co/palantir/341d5cae-a473-4813-9a6c-0f67fcc1b253) |
 | **Sendbird** | Forward Deployed Product Manager, Intern | Product | Seoul, South Korea | — | [Apply](https://sendbird.com/careers?gh_jid=8276047002) |
 
-<details><summary>🔒 Closed postings (72)</summary>
+<details><summary>🔒 Closed postings (75)</summary>
 
 | Company | Role | Track | Location | Season | Link |
 |---|---|---|---|---|---|
@@ -192,8 +190,11 @@ Updated **daily** — postings are pulled automatically from company job boards,
 | **Jump Trading** | Campus Quantitative Trader (Intern) | Quant | Hong Kong, Shanghai | — | 🔒 Closed |
 | **KRAFTON** | [AI Frontier Div.] Research Assistant (일본어 능통자, 인턴) | AI/ML | Seoul, Seoul, South Korea | — | 🔒 Closed |
 | **KRAFTON** | [AI Research Div.] AI Companion Team Internship (2년 이상 / 인턴) | AI/ML | Seoul | — | 🔒 Closed |
+| **KRAFTON** | [AI Research Div.] Foundation Model Evaluation Engineer - 독자 AI 파운데이션 모델 (2년 이상 / 인턴) | AI/ML | Seoul | — | 🔒 Closed |
 | **KRAFTON** | [AI Research Div.] Research Engineer - Vision Language Action Game Agent (2년 이상 / 인턴) | AI/ML | Seoul | — | 🔒 Closed |
+| **KRAFTON** | [AI Research Div.] Research Scientist Intern - 독자 AI 파운데이션 모델 (2년 이상 / 인턴) | AI/ML | Seoul | — | 🔒 Closed |
 | **KRAFTON** | [AI Research Div.] Research Scientist - Specialized Model (2년 이상 / 인턴) | AI/ML | Seoul, Seoul, South Korea | — | 🔒 Closed |
+| **KRAFTON** | [AI Research Div.] Data Project Manager (경력무관 / 인턴) | AI/ML | Seoul, Seoul, South Korea | — | 🔒 Closed |
 | **Micron** | Intern - Vertical Product Engineer (VPE) | SWE | MSB, Singapore | — | 🔒 Closed |
 | **Micron** | Intern - Product Development Engineer | SWE | MSB, Singapore | — | 🔒 Closed |
 | **Micron** | Intern - AI Product Management | Product | Fab 10A, Singapore | — | 🔒 Closed |

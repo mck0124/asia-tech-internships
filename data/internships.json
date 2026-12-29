@@ -794,7 +794,7 @@
     ],
     "season": "—",
     "url": "https://job-boards.greenhouse.io/krafton/jobs/8632414002",
-    "status": "open",
+    "status": "closed",
     "source": "auto",
     "added": "2026-11-13"
   },
@@ -826,7 +826,7 @@
     ],
     "season": "—",
     "url": "https://job-boards.greenhouse.io/krafton/jobs/8401231002",
-    "status": "open",
+    "status": "closed",
     "source": "auto",
     "added": "2026-11-13"
   },
@@ -2449,7 +2449,7 @@
     ],
     "season": "—",
     "url": "https://job-boards.greenhouse.io/krafton/jobs/8798984002",
-    "status": "open",
+    "status": "closed",
     "source": "auto",
     "added": "2026-11-26"
   },
@@ -2907,5 +2907,22 @@
     "status": "open",
     "source": "auto",
     "added": "2026-12-26"
+  },
+  {
+    "company": "NAVER",
+    "role": "[네이버랩스] 극한 환경을 위한 로봇 구동팩/냉각 시스템 개발 (인턴십)",
+    "category": "SWE",
+    "locations": [
+      "Seongnam (Pangyo), Korea"
+    ],
+    "countries": [
+      "KR"
+    ],
+    "season": "—",
+    "url": "https://recruit.navercorp.com/rcrt/view.do?annoId=30005888",
+    "status": "open",
+    "source": "auto",
+    "deadline": "2027-01-17",
+    "added": "2026-12-29"
   }
 ]
