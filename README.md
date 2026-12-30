@@ -9,7 +9,7 @@ Updated **daily** — postings are pulled automatically from company job boards,
 **Legend:** 🆕 added in the last 7 days · ⏰ deadline (🔥 = within 7 days) · 🛂 visa info · 🗣 extra language required · 🧪 assessment type — badges appear only when the info is known. Season `—` = not stated in the posting.
 
 <!-- TABLE:START -->
-**106 open** · 181 total · last updated 2026-12-29
+**107 open** · 182 total · last updated 2026-12-30
 
 ### 🇭🇰 Hong Kong (41)
 
@@ -118,7 +118,7 @@ Updated **daily** — postings are pulled automatically from company job boards,
 | **Virtu Financial** | 2027 Internship - Quantitative Trading | Quant | Singapore | 2027 | [Apply](https://job-boards.greenhouse.io/virtu/jobs/5208637002) |
 | **Virtu Financial** | 2027 Internship – Software Engineer | SWE | Singapore | 2027 | [Apply](https://job-boards.greenhouse.io/virtu/jobs/5513756002) |
 
-### 🇰🇷 South Korea (15)
+### 🇰🇷 South Korea (16)
 
 | Company | Role | Track | Location | Season | Link |
 |---|---|---|---|---|---|
@@ -126,6 +126,7 @@ Updated **daily** — postings are pulled automatically from company job boards,
 | **NAVER** 🆕 | [NAVER] HCI Research Scientist (인턴)<br>⏰ 2027-01-12 | AI/ML | Seongnam (Pangyo), Korea | — | [Apply](https://recruit.navercorp.com/rcrt/view.do?annoId=30005886) |
 | **NAVER** 🆕 | [네이버랩스] 극한 환경을 위한 로봇 구동팩/냉각 시스템 개발 (인턴십)<br>⏰ 2027-01-17 | SWE | Seongnam (Pangyo), Korea | — | [Apply](https://recruit.navercorp.com/rcrt/view.do?annoId=30005888) |
 | **Daangn (당근)** | [2027 당근 ML] Software Engineer, Machine Learning (석사, 신입) | AI/ML | SEOUL | New Grad 2027 | [Apply](https://about.daangn.com?gh_jid=8235601003) |
+| **Daangn (당근)** 🆕 | Software Engineer, Data (인턴) - 데이터 가치화 | Data | SEOUL | — | [Apply](https://about.daangn.com?gh_jid=7562298003) |
 | **FuriosaAI** | Algorithm - AI Research Engineer Intern | AI/ML | Seoul, South Korea | — | [Apply](https://furiosa.ai/careers?gh_jid=4005768201) |
 | **Kakao (카카오)** | 생성형 모델 Research Engineer (Post-training) (신입/경력) | AI/ML | 판교 | New Grad | [Apply](https://careers.kakao.com/jobs/P-14581) |
 | **Kakao (카카오)** | LLM Research Engineer (Post-training) (신입/경력) | AI/ML | 판교 | New Grad | [Apply](https://careers.kakao.com/jobs/P-14558) |
