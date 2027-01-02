@@ -9,7 +9,7 @@ Updated **daily** — postings are pulled automatically from company job boards,
 **Legend:** 🆕 added in the last 7 days · ⏰ deadline (🔥 = within 7 days) · 🛂 visa info · 🗣 extra language required · 🧪 assessment type — badges appear only when the info is known. Season `—` = not stated in the posting.
 
 <!-- TABLE:START -->
-**107 open** · 182 total · last updated 2027-01-01
+**107 open** · 182 total · last updated 2027-01-02
 
 ### 🇭🇰 Hong Kong (41)
 
@@ -48,7 +48,7 @@ Updated **daily** — postings are pulled automatically from company job boards,
 | **Point72** | 2027 MI Data Research & AI Intern - APAC | AI/ML | Hong Kong, Singapore, Japan | 2027 | [Apply](https://boards.greenhouse.io/point72/jobs/8899753002?gh_jid=8899753002) |
 | **Point72** | 2027 Trader Summer Intern (12-week program) | Quant | Hong Kong Japan | 2027 | [Apply](https://boards.greenhouse.io/point72/jobs/8932943002?gh_jid=8932943002) |
 | **Point72** | Quantitative Researcher - Intern | Quant | London, Paris, Hong Kong, Tokyo | — | [Apply](https://boards.greenhouse.io/point72/jobs/7297657002?gh_jid=7297657002) |
-| **Point72** 🆕 | Quantitative Researcher Intern | Quant | London, Paris, Hong Kong | — | [Apply](https://boards.greenhouse.io/point72/jobs/8999284002?gh_jid=8999284002) |
+| **Point72** | Quantitative Researcher Intern | Quant | London, Paris, Hong Kong | — | [Apply](https://boards.greenhouse.io/point72/jobs/8999284002?gh_jid=8999284002) |
 | **Schonfeld** | 2027 Quantitative C++ Developer Intern | Quant | Hong Kong, Hong Kong | 2027 | [Apply](https://job-boards.greenhouse.io/schonfeld/jobs/8238451) |
 | **Schonfeld** | 2027 Software Engineering Intern | SWE | Hong Kong, Hong Kong | 2027 | [Apply](https://job-boards.greenhouse.io/schonfeld/jobs/8346891) |
 | **Squarepoint Capital** | Graduate Trading Applications Specialist | Quant | London, Montreal, New York, Houston, Hong Kong | New Grad | [Apply](https://www.squarepoint-capital.com/open-opportunities?id=6100081&gh_jid=6100081) |
@@ -97,7 +97,7 @@ Updated **daily** — postings are pulled automatically from company job boards,
 | **PayPal** | Software Engineer Intern - Backend | SWE | Central Singapore, Singapore | — | [Apply](https://paypal.wd1.myworkdayjobs.com/jobs/job/Central-Singapore-Singapore/Software-Engineer-Intern---Backend_R0138931) |
 | **PayPal** | Full Stack Software Engineer Intern | SWE | Central Singapore, Singapore | — | [Apply](https://paypal.wd1.myworkdayjobs.com/jobs/job/Central-Singapore-Singapore/Full-Stack-Software-Engineer-Intern_R0138930) |
 | **Point72** | 2027 MI Data Research & AI Intern - APAC | AI/ML | Hong Kong, Singapore, Japan | 2027 | [Apply](https://boards.greenhouse.io/point72/jobs/8899753002?gh_jid=8899753002) |
-| **Point72** 🆕 | Quantitative Researcher Intern | Quant | Singapore | — | [Apply](https://boards.greenhouse.io/point72/jobs/8999287002?gh_jid=8999287002) |
+| **Point72** | Quantitative Researcher Intern | Quant | Singapore | — | [Apply](https://boards.greenhouse.io/point72/jobs/8999287002?gh_jid=8999287002) |
 | **Salesforce** | Summer 2027 Intern - AI Research | AI/ML | Singapore - Singapore | Summer 2027 | [Apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Singapore---Singapore/XMLNAME-2025-PhD-Intern---AI-Research--Singapore_JR267880-2) |
 | **Schonfeld** | 2027 Enterprise Data Intern | Data | Singapore, Central, Singapore | 2027 | [Apply](https://job-boards.greenhouse.io/schonfeld/jobs/8356741) |
 | **Schonfeld** | 2027 Software Engineering Intern | SWE | Singapore, Central, Singapore | 2027 | [Apply](https://job-boards.greenhouse.io/schonfeld/jobs/8356747) |
@@ -123,7 +123,7 @@ Updated **daily** — postings are pulled automatically from company job boards,
 | Company | Role | Track | Location | Season | Link |
 |---|---|---|---|---|---|
 | **NAVER** | [네이버랩스] Frontend Engineer (3D Graphics, 인턴십)<br>🔥 2027-01-03 | SWE | Seongnam (Pangyo), Korea | — | [Apply](https://recruit.navercorp.com/rcrt/view.do?annoId=30005818) |
-| **NAVER** 🆕 | [NAVER] HCI Research Scientist (인턴)<br>⏰ 2027-01-12 | AI/ML | Seongnam (Pangyo), Korea | — | [Apply](https://recruit.navercorp.com/rcrt/view.do?annoId=30005886) |
+| **NAVER** | [NAVER] HCI Research Scientist (인턴)<br>⏰ 2027-01-12 | AI/ML | Seongnam (Pangyo), Korea | — | [Apply](https://recruit.navercorp.com/rcrt/view.do?annoId=30005886) |
 | **NAVER** 🆕 | [네이버랩스] 극한 환경을 위한 로봇 구동팩/냉각 시스템 개발 (인턴십)<br>⏰ 2027-01-17 | SWE | Seongnam (Pangyo), Korea | — | [Apply](https://recruit.navercorp.com/rcrt/view.do?annoId=30005888) |
 | **Daangn (당근)** | [2027 당근 ML] Software Engineer, Machine Learning (석사, 신입) | AI/ML | SEOUL | New Grad 2027 | [Apply](https://about.daangn.com?gh_jid=8235601003) |
 | **Daangn (당근)** 🆕 | Software Engineer, Data (인턴) - 데이터 가치화 | Data | SEOUL | — | [Apply](https://about.daangn.com?gh_jid=7562298003) |
